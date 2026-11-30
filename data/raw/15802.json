@@ -1,0 +1,25 @@
+{
+  "answers": {
+    "core": null,
+    "format": "form2026",
+    "workaround": null
+  },
+  "assignees": 0,
+  "closedAt": null,
+  "comments": 5,
+  "createdAt": "2026-11-27T00:17:59Z",
+  "down": 0,
+  "labels": [
+    "platform:android",
+    "topic:editor",
+    "usability"
+  ],
+  "milestone": null,
+  "number": 15802,
+  "state": "OPEN",
+  "stateReason": null,
+  "title": "Improve Mobile Editor Viewport Navigation (Gestures); Ideally entirely remove the view joysticks",
+  "up": 0,
+  "updatedAt": "2026-11-27T22:25:30Z",
+  "url": "https://github.com/godotengine/godot-proposals/issues/15802"
+}

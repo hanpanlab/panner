@@ -18,7 +18,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Drag and drop signals into editor to connect them",
-  "up": 27,
+  "up": 28,
   "updatedAt": "2025-04-30T00:02:16Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/6347"
 }

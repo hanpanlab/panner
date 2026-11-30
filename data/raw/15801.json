@@ -1,0 +1,21 @@
+{
+  "answers": {
+    "core": null,
+    "format": "form2026",
+    "workaround": null
+  },
+  "assignees": 0,
+  "closedAt": null,
+  "comments": 0,
+  "createdAt": "2026-11-26T23:54:29Z",
+  "down": 0,
+  "labels": [],
+  "milestone": null,
+  "number": 15801,
+  "state": "OPEN",
+  "stateReason": null,
+  "title": "Improve CSGShape Editing by mimicking the functionality of the Polygon2D editor and improving gizmos",
+  "up": 0,
+  "updatedAt": "2026-11-27T01:18:47Z",
+  "url": "https://github.com/godotengine/godot-proposals/issues/15801"
+}

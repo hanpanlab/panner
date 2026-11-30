@@ -18,7 +18,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Rework the TileMap terrain system to improve its usability",
-  "up": 190,
+  "up": 191,
   "updatedAt": "2026-07-20T16:07:48Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/5575"
 }

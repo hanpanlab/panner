@@ -17,7 +17,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Display inlay hints for `@icon()` annotations in the script editor",
-  "up": 1,
+  "up": 2,
   "updatedAt": "2026-02-03T11:46:00Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/14131"
 }

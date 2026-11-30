@@ -1,0 +1,21 @@
+{
+  "answers": {
+    "core": null,
+    "format": "form2026",
+    "workaround": null
+  },
+  "assignees": 0,
+  "closedAt": null,
+  "comments": 0,
+  "createdAt": "2026-11-29T18:51:27Z",
+  "down": 0,
+  "labels": [],
+  "milestone": null,
+  "number": 15816,
+  "state": "OPEN",
+  "stateReason": null,
+  "title": "Disable Bone2D angle constraint gizmo if angle constraints are disabled",
+  "up": 0,
+  "updatedAt": "2026-11-29T18:53:05Z",
+  "url": "https://github.com/godotengine/godot-proposals/issues/15816"
+}

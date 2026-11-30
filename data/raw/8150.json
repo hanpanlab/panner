@@ -18,7 +18,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Don't switch to 2D view when selecting a control node that is child of a SubViewport",
-  "up": 26,
+  "up": 27,
   "updatedAt": "2026-01-04T20:28:29Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/8150"
 }

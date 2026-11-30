@@ -17,7 +17,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Add a rudimentary project sandboxing system",
-  "up": 3,
+  "up": 4,
   "updatedAt": "2025-10-15T15:22:56Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/13384"
 }

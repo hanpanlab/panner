@@ -6,7 +6,7 @@
   },
   "assignees": 0,
   "closedAt": null,
-  "comments": 1,
+  "comments": 2,
   "createdAt": "2026-11-24T10:38:25Z",
   "down": 0,
   "labels": [
@@ -19,6 +19,6 @@
   "stateReason": null,
   "title": "Add a method to get the operating system font size setting",
   "up": 0,
-  "updatedAt": "2026-11-25T17:19:45Z",
+  "updatedAt": "2026-11-26T21:12:37Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/15794"
 }

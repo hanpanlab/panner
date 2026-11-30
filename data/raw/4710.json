@@ -17,7 +17,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Export Godot Engine movies to ffmpeg pipe (nut server)",
-  "up": 15,
+  "up": 16,
   "updatedAt": "2026-10-23T04:19:57Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/4710"
 }

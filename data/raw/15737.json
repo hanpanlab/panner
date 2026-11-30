@@ -6,7 +6,7 @@
   },
   "assignees": 0,
   "closedAt": null,
-  "comments": 2,
+  "comments": 6,
   "createdAt": "2026-11-03T17:11:19Z",
   "down": 0,
   "labels": [
@@ -19,6 +19,6 @@
   "stateReason": null,
   "title": "FileSystem: add button to toggle off Auto-scroll to & focus opened scene on scene change",
   "up": 1,
-  "updatedAt": "2026-11-05T12:55:06Z",
+  "updatedAt": "2026-11-27T20:28:54Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/15737"
 }

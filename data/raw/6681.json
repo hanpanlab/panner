@@ -19,7 +19,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "[TRACKER] Animation general usability improvements",
-  "up": 20,
+  "up": 21,
   "updatedAt": "2026-09-11T13:21:07Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/6681"
 }

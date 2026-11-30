@@ -5,19 +5,20 @@
     "workaround": "No, it can't."
   },
   "assignees": 0,
-  "closedAt": null,
-  "comments": 0,
+  "closedAt": "2026-11-27T14:01:30Z",
+  "comments": 1,
   "createdAt": "2020-08-19T20:26:41Z",
   "down": 0,
   "labels": [
+    "archived",
     "topic:editor"
   ],
   "milestone": null,
   "number": 1391,
-  "state": "OPEN",
-  "stateReason": null,
+  "state": "CLOSED",
+  "stateReason": "NOT_PLANNED",
   "title": "Update SpriteFrames spritesheet",
   "up": 0,
-  "updatedAt": "2020-08-19T20:26:56Z",
+  "updatedAt": "2026-11-27T14:01:36Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/1391"
 }

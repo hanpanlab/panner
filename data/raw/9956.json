@@ -17,7 +17,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Add a single-color procedural Texture2D resource",
-  "up": 39,
+  "up": 40,
   "updatedAt": "2026-11-14T22:27:50Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/9956"
 }

@@ -6,7 +6,7 @@
   },
   "assignees": 0,
   "closedAt": null,
-  "comments": 21,
+  "comments": 22,
   "createdAt": "2026-07-07T12:24:35Z",
   "down": 0,
   "labels": [
@@ -20,6 +20,6 @@
   "stateReason": null,
   "title": "Remove the `Loader` page from the `WebEditor` and move its functionality to `Project Manager` and html top menu",
   "up": 1,
-  "updatedAt": "2026-10-05T17:37:27Z",
+  "updatedAt": "2026-11-29T19:06:34Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/15143"
 }

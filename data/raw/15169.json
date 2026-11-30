@@ -18,6 +18,6 @@
   "stateReason": null,
   "title": "Add cycle-length-aware synchronization for AnimationNodeStateMachine transitions",
   "up": 3,
-  "updatedAt": "2026-07-12T11:37:37Z",
+  "updatedAt": "2026-11-29T04:37:37Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/15169"
 }

@@ -17,7 +17,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Implement group-based threaded scene processing",
-  "up": 102,
+  "up": 103,
   "updatedAt": "2026-02-24T13:21:34Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/6424"
 }

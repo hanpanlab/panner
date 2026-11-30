@@ -17,7 +17,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Integrate templates for a new project into \"Create New Project\" window",
-  "up": 13,
+  "up": 14,
   "updatedAt": "2022-07-21T08:38:16Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/3029"
 }

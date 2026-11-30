@@ -17,7 +17,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Allow custom classes to define their own operator behavior (operator overloading)",
-  "up": 89,
+  "up": 90,
   "updatedAt": "2025-02-21T11:36:34Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/8383"
 }

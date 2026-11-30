@@ -22,6 +22,6 @@
   "stateReason": null,
   "title": "Add native Metal 4 API (MTL4CommandQueue) RenderingDeviceDriver backend for macOS 26+ / iOS 26+",
   "up": 0,
-  "updatedAt": "2026-11-17T16:12:36Z",
+  "updatedAt": "2026-11-29T05:23:47Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/15770"
 }

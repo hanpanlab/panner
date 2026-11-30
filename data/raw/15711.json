@@ -6,7 +6,7 @@
   },
   "assignees": 0,
   "closedAt": null,
-  "comments": 7,
+  "comments": 8,
   "createdAt": "2026-10-28T18:02:11Z",
   "down": 0,
   "labels": [
@@ -19,6 +19,6 @@
   "stateReason": null,
   "title": "[5.0] Make `as` and `is` pure type casting/checking operations",
   "up": 8,
-  "updatedAt": "2026-10-29T07:34:59Z",
+  "updatedAt": "2026-11-26T14:21:33Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/15711"
 }

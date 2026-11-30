@@ -1,0 +1,24 @@
+{
+  "answers": {
+    "core": null,
+    "format": "form2026",
+    "workaround": null
+  },
+  "assignees": 0,
+  "closedAt": null,
+  "comments": 4,
+  "createdAt": "2026-11-26T18:34:48Z",
+  "down": 0,
+  "labels": [
+    "topic:editor",
+    "usability"
+  ],
+  "milestone": null,
+  "number": 15800,
+  "state": "OPEN",
+  "stateReason": null,
+  "title": "Right-clicking items in the FileSystem dock, Script list and Scene tree shouldn't also open or navigate to them",
+  "up": 2,
+  "updatedAt": "2026-11-27T18:52:45Z",
+  "url": "https://github.com/godotengine/godot-proposals/issues/15800"
+}

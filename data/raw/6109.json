@@ -19,7 +19,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Implement Mesh streaming",
-  "up": 100,
+  "up": 101,
   "updatedAt": "2025-11-14T18:28:02Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/6109"
 }

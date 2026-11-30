@@ -10,6 +10,7 @@
   "createdAt": "2026-11-19T03:46:34Z",
   "down": 6,
   "labels": [
+    "breaks compat",
     "topic:core"
   ],
   "milestone": null,
@@ -18,6 +19,6 @@
   "stateReason": null,
   "title": "Node2D/3D/Control parental type influence should propagate through descendant nodes of other types",
   "up": 1,
-  "updatedAt": "2026-11-22T17:42:26Z",
+  "updatedAt": "2026-11-26T15:20:08Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/15783"
 }

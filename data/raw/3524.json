@@ -17,7 +17,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Spin slider: More flexibility for manual float input regardless of range parameters",
-  "up": 21,
+  "up": 22,
   "updatedAt": "2024-07-01T15:25:59Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/3524"
 }

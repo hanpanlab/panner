@@ -19,7 +19,7 @@
   "state": "CLOSED",
   "stateReason": "NOT_PLANNED",
   "title": "Add support for loading (and/or importing) animated images (GIF, APNG)",
-  "up": 26,
+  "up": 27,
   "updatedAt": "2022-09-18T21:29:48Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/1433"
 }
