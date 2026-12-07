@@ -18,7 +18,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Options for emphasizing functional/unique nodes in the scene tree dock",
-  "up": 11,
+  "up": 12,
   "updatedAt": "2026-11-17T15:02:19Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/15774"
 }

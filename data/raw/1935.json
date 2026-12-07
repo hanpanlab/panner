@@ -17,7 +17,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Add scene binding for optional tight-coupling between Node-extending Scripts and PackedScene resources",
-  "up": 59,
+  "up": 60,
   "updatedAt": "2025-02-16T04:30:32Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/1935"
 }

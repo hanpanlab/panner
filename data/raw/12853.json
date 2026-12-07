@@ -19,7 +19,7 @@
   "state": "CLOSED",
   "stateReason": "COMPLETED",
   "title": "Automatically change editing plane when orthographic view aligns with editing plane in the GridMap editor",
-  "up": 4,
+  "up": 5,
   "updatedAt": "2026-06-26T13:57:07Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/12853"
 }

@@ -18,7 +18,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Add a property to disable fog in Label3D",
-  "up": 6,
+  "up": 7,
   "updatedAt": "2026-02-06T01:18:13Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/14157"
 }

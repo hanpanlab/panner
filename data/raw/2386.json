@@ -17,7 +17,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "AnimationTree - Allow reusing existing nodes / multiple connections",
-  "up": 38,
+  "up": 39,
   "updatedAt": "2025-10-19T19:56:19Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/2386"
 }

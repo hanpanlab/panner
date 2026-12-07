@@ -19,7 +19,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Improve object duplication shortcuts in the editor",
-  "up": 25,
+  "up": 26,
   "updatedAt": "2025-09-01T22:02:59Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/1381"
 }

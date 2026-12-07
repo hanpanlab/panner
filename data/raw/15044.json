@@ -17,7 +17,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Add `_equals()` and `_hashcode()` methods to Object and allow custom classes to be used as keys in Dictionaries",
-  "up": 1,
+  "up": 2,
   "updatedAt": "2026-08-23T00:44:49Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/15044"
 }

@@ -17,7 +17,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Simplify custom Godot builds by importing the build template tables into Godot's repo",
-  "up": 9,
+  "up": 11,
   "updatedAt": "2026-08-09T11:24:19Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/15351"
 }

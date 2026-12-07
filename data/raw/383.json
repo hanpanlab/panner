@@ -18,7 +18,7 @@
   "state": "CLOSED",
   "stateReason": "NOT_PLANNED",
   "title": "Add support for bone constraints",
-  "up": 18,
+  "up": 19,
   "updatedAt": "2022-09-19T02:28:55Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/383"
 }

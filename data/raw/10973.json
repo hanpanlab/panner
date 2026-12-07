@@ -17,7 +17,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "@export var with different name instead of variable name",
-  "up": 21,
+  "up": 22,
   "updatedAt": "2025-08-02T19:52:46Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/10973"
 }

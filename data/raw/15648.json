@@ -17,7 +17,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "GDScript: Expand `UNREACHABLE_CODE` to some statements after `if`/`while`/`match`/`for`",
-  "up": 1,
+  "up": 2,
   "updatedAt": "2026-11-27T08:23:52Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/15648"
 }

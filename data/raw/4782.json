@@ -19,7 +19,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Implement optional offline baking for ReflectionProbes to improve performance and quality",
-  "up": 30,
+  "up": 31,
   "updatedAt": "2026-08-17T01:52:59Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/4782"
 }

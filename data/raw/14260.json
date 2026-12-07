@@ -18,7 +18,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Add an API to move/rename project files to `EditorFileSystem`, which works similarly to the FileSystem dock move operation",
-  "up": 6,
+  "up": 7,
   "updatedAt": "2026-02-20T11:09:42Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/14260"
 }

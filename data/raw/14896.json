@@ -6,7 +6,7 @@
   },
   "assignees": 0,
   "closedAt": null,
-  "comments": 1,
+  "comments": 3,
   "createdAt": "2026-05-22T21:50:56Z",
   "down": 0,
   "labels": [
@@ -19,6 +19,6 @@
   "stateReason": null,
   "title": "Add custom interface warning color (for foreign node)",
   "up": 1,
-  "updatedAt": "2026-07-03T17:38:11Z",
+  "updatedAt": "2026-12-03T16:18:49Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/14896"
 }

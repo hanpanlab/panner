@@ -20,6 +20,6 @@
   "stateReason": null,
   "title": "Remove implicit conversions between `PackedArray` and `Array`",
   "up": 10,
-  "updatedAt": "2026-09-22T19:49:56Z",
+  "updatedAt": "2026-11-30T19:03:09Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/15544"
 }

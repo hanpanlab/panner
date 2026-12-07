@@ -17,7 +17,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Add NavigationArea to mark areas on NavigationRegion(s) as water, ground, etc.",
-  "up": 10,
+  "up": 11,
   "updatedAt": "2025-02-01T21:43:48Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/5116"
 }

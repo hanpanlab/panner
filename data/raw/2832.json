@@ -18,7 +18,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Deprecate \"Theme\" in favor of  \"Configuration\"",
-  "up": 32,
+  "up": 33,
   "updatedAt": "2023-02-24T03:47:38Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/2832"
 }

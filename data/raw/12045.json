@@ -17,7 +17,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Expose the `Dictionary.get_key_at_index()` method in GDScript",
-  "up": 5,
+  "up": 6,
   "updatedAt": "2025-03-22T10:44:49Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/12045"
 }

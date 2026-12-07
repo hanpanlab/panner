@@ -18,7 +18,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Provide an API for HID input and output reports",
-  "up": 4,
+  "up": 5,
   "updatedAt": "2025-08-15T10:36:38Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/12089"
 }

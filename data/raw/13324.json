@@ -18,7 +18,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Improve Theme Type Variation Workflow",
-  "up": 29,
+  "up": 30,
   "updatedAt": "2026-04-04T14:31:43Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/13324"
 }

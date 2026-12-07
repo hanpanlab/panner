@@ -17,7 +17,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Add conditional/printing breakpoints",
-  "up": 38,
+  "up": 39,
   "updatedAt": "2025-01-05T02:09:58Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/909"
 }

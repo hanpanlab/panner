@@ -1,0 +1,21 @@
+{
+  "answers": {
+    "core": null,
+    "format": "form2026",
+    "workaround": null
+  },
+  "assignees": 0,
+  "closedAt": null,
+  "comments": 7,
+  "createdAt": "2026-12-05T17:55:15Z",
+  "down": 0,
+  "labels": [],
+  "milestone": null,
+  "number": 15842,
+  "state": "OPEN",
+  "stateReason": null,
+  "title": "Add Function to Detect if Left and Right Mouse Buttons are Swapped by the OS",
+  "up": 1,
+  "updatedAt": "2026-12-06T21:17:29Z",
+  "url": "https://github.com/godotengine/godot-proposals/issues/15842"
+}

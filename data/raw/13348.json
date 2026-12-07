@@ -17,7 +17,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Add ability to change CheckButton texture size, stretch mode",
-  "up": 0,
+  "up": 1,
   "updatedAt": "2025-10-09T10:17:16Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/13348"
 }

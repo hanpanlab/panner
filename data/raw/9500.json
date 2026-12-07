@@ -17,7 +17,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Give C# users a way to expose files from within a .pck to be loaded using nuget packages",
-  "up": 4,
+  "up": 5,
   "updatedAt": "2025-02-28T18:58:48Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/9500"
 }

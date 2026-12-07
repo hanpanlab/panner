@@ -6,7 +6,7 @@
   },
   "assignees": 0,
   "closedAt": null,
-  "comments": 9,
+  "comments": 10,
   "createdAt": "2022-08-29T18:59:44Z",
   "down": 0,
   "labels": [
@@ -19,6 +19,6 @@
   "stateReason": null,
   "title": "Expose `_edit_get_rect()` and `_edit_use_rect()` to scripting",
   "up": 68,
-  "updatedAt": "2025-11-13T05:30:14Z",
+  "updatedAt": "2026-11-30T08:43:37Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/5289"
 }

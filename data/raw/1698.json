@@ -18,7 +18,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Add optional scattering (distance blur) to non-volumetric fog",
-  "up": 21,
+  "up": 22,
   "updatedAt": "2022-09-09T17:52:20Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/1698"
 }

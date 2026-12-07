@@ -6,7 +6,7 @@
   },
   "assignees": 0,
   "closedAt": null,
-  "comments": 16,
+  "comments": 18,
   "createdAt": "2020-09-26T07:52:46Z",
   "down": 6,
   "labels": [
@@ -18,6 +18,6 @@
   "stateReason": null,
   "title": "Implement method overloading in GDScript",
   "up": 291,
-  "updatedAt": "2026-11-13T18:20:32Z",
+  "updatedAt": "2026-12-02T16:31:46Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/1571"
 }

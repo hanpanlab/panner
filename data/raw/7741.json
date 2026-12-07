@@ -18,7 +18,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Add ability to mark regions of the world as dirty for SDFGI",
-  "up": 33,
+  "up": 34,
   "updatedAt": "2023-09-19T12:24:59Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/7741"
 }

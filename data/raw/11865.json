@@ -19,7 +19,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Grab GUI focus on BBCode hyperlinks in RichTextLabel",
-  "up": 4,
+  "up": 5,
   "updatedAt": "2025-05-03T17:43:49Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/11865"
 }

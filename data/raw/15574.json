@@ -18,7 +18,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Expose `EditorNode::get_object_icon()` in EditorInterface",
-  "up": 4,
+  "up": 5,
   "updatedAt": "2026-11-24T16:01:27Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/15574"
 }

@@ -19,7 +19,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Automatically create stub methods for inherited abstract methods",
-  "up": 19,
+  "up": 20,
   "updatedAt": "2026-02-23T19:50:46Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/13371"
 }

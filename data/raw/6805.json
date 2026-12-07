@@ -17,7 +17,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Add named / multiple swatch palettes to ColorPicker",
-  "up": 8,
+  "up": 9,
   "updatedAt": "2023-05-04T00:17:52Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/6805"
 }

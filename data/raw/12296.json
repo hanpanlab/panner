@@ -6,7 +6,7 @@
   },
   "assignees": 0,
   "closedAt": null,
-  "comments": 14,
+  "comments": 15,
   "createdAt": "2025-04-23T00:14:57Z",
   "down": 2,
   "labels": [
@@ -18,6 +18,6 @@
   "stateReason": null,
   "title": "Allow Godot to work with C# classes that don't have a parameterless constructor",
   "up": 2,
-  "updatedAt": "2026-05-18T11:31:55Z",
+  "updatedAt": "2026-12-06T03:46:32Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/12296"
 }

@@ -18,7 +18,7 @@
   "state": "OPEN",
   "stateReason": "REOPENED",
   "title": "Implement an inverse Y-Sort option",
-  "up": 15,
+  "up": 16,
   "updatedAt": "2026-06-29T02:44:33Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/7015"
 }

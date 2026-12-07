@@ -19,7 +19,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Add two-finger undo and three-finger redo gestures in the mobile editor",
-  "up": 1,
+  "up": 2,
   "updatedAt": "2026-11-27T14:13:45Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/15803"
 }

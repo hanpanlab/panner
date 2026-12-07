@@ -17,7 +17,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Add a String method to escape BBCode",
-  "up": 9,
+  "up": 10,
   "updatedAt": "2026-11-21T10:47:42Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/15789"
 }

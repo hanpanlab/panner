@@ -6,7 +6,7 @@
   },
   "assignees": 0,
   "closedAt": null,
-  "comments": 1,
+  "comments": 2,
   "createdAt": "2026-11-27T09:45:04Z",
   "down": 0,
   "labels": [
@@ -19,6 +19,6 @@
   "stateReason": null,
   "title": "Change main loop to use synchronous physics",
   "up": 0,
-  "updatedAt": "2026-11-29T03:34:32Z",
+  "updatedAt": "2026-11-30T04:39:27Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/15807"
 }

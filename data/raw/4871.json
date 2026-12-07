@@ -17,7 +17,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Add a method to get the amount of video memory available on the system",
-  "up": 7,
+  "up": 8,
   "updatedAt": "2022-07-14T13:45:57Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/4871"
 }

@@ -6,7 +6,7 @@
   },
   "assignees": 0,
   "closedAt": null,
-  "comments": 1,
+  "comments": 2,
   "createdAt": "2026-10-22T10:15:23Z",
   "down": 0,
   "labels": [
@@ -18,6 +18,6 @@
   "stateReason": null,
   "title": "Allow bbcode [img] to inherit the RichTextLabels's default font color",
   "up": 2,
-  "updatedAt": "2026-11-23T19:14:21Z",
+  "updatedAt": "2026-11-30T11:17:55Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/15684"
 }

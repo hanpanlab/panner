@@ -18,7 +18,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Add one-way collision direction for tiles",
-  "up": 62,
+  "up": 63,
   "updatedAt": "2025-11-19T21:55:50Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/7483"
 }

@@ -17,7 +17,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Support the addition of custom preprocessor defines in C# project files",
-  "up": 7,
+  "up": 8,
   "updatedAt": "2024-07-30T11:48:36Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/10322"
 }

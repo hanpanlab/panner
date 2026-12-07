@@ -17,7 +17,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Add methods to generate random `Vector2`/`Vector3` points with uniform distribution in a circle/sphere",
-  "up": 23,
+  "up": 24,
   "updatedAt": "2026-01-30T23:54:57Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/1731"
 }

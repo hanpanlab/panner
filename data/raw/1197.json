@@ -18,7 +18,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Add level streaming and stitching tools for creating large open worlds",
-  "up": 101,
+  "up": 102,
   "updatedAt": "2021-06-17T20:42:24Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/1197"
 }

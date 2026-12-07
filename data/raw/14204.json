@@ -19,7 +19,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Core: Expose whether functions are \"pure\" in bindings",
-  "up": 4,
+  "up": 5,
   "updatedAt": "2026-02-11T14:12:28Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/14204"
 }

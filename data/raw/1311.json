@@ -17,7 +17,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Add a `const`/`final` qualifier for methods that shouldn't be overridden",
-  "up": 17,
+  "up": 18,
   "updatedAt": "2020-11-14T02:27:54Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/1311"
 }

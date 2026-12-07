@@ -1,0 +1,25 @@
+{
+  "answers": {
+    "core": null,
+    "format": "form2026",
+    "workaround": null
+  },
+  "assignees": 0,
+  "closedAt": null,
+  "comments": 1,
+  "createdAt": "2026-12-01T19:15:30Z",
+  "down": 0,
+  "labels": [
+    "breaks compat",
+    "topic:audio",
+    "topic:gui"
+  ],
+  "milestone": null,
+  "number": 15825,
+  "state": "OPEN",
+  "stateReason": null,
+  "title": "Give AudioStreamPlayer and VideoStreamPlayer properties and methods consistent names",
+  "up": 0,
+  "updatedAt": "2026-12-01T19:20:12Z",
+  "url": "https://github.com/godotengine/godot-proposals/issues/15825"
+}

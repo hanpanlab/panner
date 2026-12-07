@@ -18,7 +18,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Create multiple RigidBodies from many several selected MeshInstances in the Scene tree dock",
-  "up": 5,
+  "up": 6,
   "updatedAt": "2020-11-06T18:45:50Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/71"
 }

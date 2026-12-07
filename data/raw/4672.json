@@ -17,7 +17,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Always duplicate internal subresources on node duplicate (except when it does not make sense to)",
-  "up": 61,
+  "up": 62,
   "updatedAt": "2026-09-25T17:15:04Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/4672"
 }

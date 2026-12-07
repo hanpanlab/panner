@@ -19,7 +19,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Add extra CUSTOM vectors for particles",
-  "up": 6,
+  "up": 7,
   "updatedAt": "2026-08-23T14:55:09Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/8263"
 }

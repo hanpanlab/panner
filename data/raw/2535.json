@@ -18,7 +18,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Add a way to customize aspect ratio range of possible aspect ratios in the game",
-  "up": 2,
+  "up": 3,
   "updatedAt": "2021-12-23T19:09:23Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/2535"
 }

@@ -18,7 +18,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Add ability to reference subresources and inspect them in filesystem",
-  "up": 77,
+  "up": 78,
   "updatedAt": "2025-08-25T14:04:12Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/8750"
 }

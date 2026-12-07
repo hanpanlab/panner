@@ -18,7 +18,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Improve behaviour of `emitting` property for `one_shot` ParticleSystems",
-  "up": 9,
+  "up": 10,
   "updatedAt": "2026-03-15T10:26:12Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/7322"
 }

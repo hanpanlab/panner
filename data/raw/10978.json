@@ -17,7 +17,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Add Memory-Mapped Files (VFS) to Godot Editor as `memory://`",
-  "up": 20,
+  "up": 21,
   "updatedAt": "2026-06-07T18:58:45Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/10978"
 }

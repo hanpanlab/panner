@@ -17,7 +17,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Add an option to disable generation of UID files",
-  "up": 73,
+  "up": 74,
   "updatedAt": "2026-08-20T02:53:29Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/11571"
 }

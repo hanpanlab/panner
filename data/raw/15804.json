@@ -19,7 +19,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Add button to Editor Toolbar to quickly add a new CSGBox to the Scene",
-  "up": 1,
+  "up": 2,
   "updatedAt": "2026-11-27T14:38:56Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/15804"
 }

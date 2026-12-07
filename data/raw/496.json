@@ -18,7 +18,7 @@
   "state": "OPEN",
   "stateReason": "REOPENED",
   "title": "Add proper and complete support for multi-pass shaders",
-  "up": 229,
+  "up": 231,
   "updatedAt": "2023-11-17T06:22:39Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/496"
 }

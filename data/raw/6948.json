@@ -6,7 +6,7 @@
   },
   "assignees": 0,
   "closedAt": null,
-  "comments": 19,
+  "comments": 15,
   "createdAt": "2023-05-26T04:35:13Z",
   "down": 0,
   "labels": [
@@ -20,6 +20,6 @@
   "stateReason": null,
   "title": "Improvements to performance on directional shadow maps",
   "up": 0,
-  "updatedAt": "2024-09-14T21:12:56Z",
+  "updatedAt": "2026-12-02T07:42:47Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/6948"
 }

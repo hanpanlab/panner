@@ -6,7 +6,7 @@
   },
   "assignees": 0,
   "closedAt": null,
-  "comments": 0,
+  "comments": 1,
   "createdAt": "2026-11-17T14:30:20Z",
   "down": 0,
   "labels": [
@@ -18,6 +18,6 @@
   "stateReason": null,
   "title": "Add debug-only contextual item \"Add to Expression Evaluator\" and rename old \"Evaluate selection\" -> \"Replace selection with pre-calculated value\"",
   "up": 0,
-  "updatedAt": "2026-11-17T17:05:43Z",
+  "updatedAt": "2026-12-02T07:39:41Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/15777"
 }

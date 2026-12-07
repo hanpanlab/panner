@@ -18,7 +18,7 @@
   "state": "OPEN",
   "stateReason": "REOPENED",
   "title": "Add \"Quick Fix\" code actions to GDScript language server",
-  "up": 8,
+  "up": 10,
   "updatedAt": "2026-07-13T19:43:43Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/13232"
 }

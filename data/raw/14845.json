@@ -18,7 +18,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Unify Joint3D spring parameters and make them understandable",
-  "up": 41,
+  "up": 42,
   "updatedAt": "2026-08-30T08:23:18Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/14845"
 }

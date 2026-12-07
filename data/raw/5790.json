@@ -18,7 +18,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Implement support for off-screen rendering",
-  "up": 58,
+  "up": 59,
   "updatedAt": "2026-10-08T06:15:06Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/5790"
 }

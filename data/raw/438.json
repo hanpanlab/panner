@@ -17,7 +17,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Implement exporting struct variables in C#",
-  "up": 143,
+  "up": 144,
   "updatedAt": "2025-03-04T06:57:24Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/438"
 }

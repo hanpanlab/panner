@@ -17,7 +17,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Add `#include` preprocessor support to GLSL compute shaders",
-  "up": 18,
+  "up": 19,
   "updatedAt": "2026-03-19T04:24:13Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/9592"
 }

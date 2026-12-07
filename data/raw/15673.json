@@ -18,7 +18,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Stop the editor FileSystem from moving to the location of moved files",
-  "up": 7,
+  "up": 8,
   "updatedAt": "2026-10-21T06:45:15Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/15673"
 }

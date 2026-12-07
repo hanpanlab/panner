@@ -18,7 +18,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Add a post-light function in the spatial shader, so that proper cel shading can be done",
-  "up": 28,
+  "up": 29,
   "updatedAt": "2026-07-29T14:06:42Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/484"
 }
