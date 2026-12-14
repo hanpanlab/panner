@@ -18,7 +18,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Implement infrastructure for second pass in the new GDScript compiler",
-  "up": 21,
+  "up": 20,
   "updatedAt": "2022-09-09T23:44:52Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/1176"
 }

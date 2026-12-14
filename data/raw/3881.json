@@ -6,7 +6,7 @@
   },
   "assignees": 0,
   "closedAt": null,
-  "comments": 11,
+  "comments": 12,
   "createdAt": "2022-01-27T17:45:23Z",
   "down": 0,
   "labels": [
@@ -18,6 +18,6 @@
   "stateReason": null,
   "title": "Readd right-click panning in the 2D editor, add Rhino navigation mode to the 3D editor",
   "up": 3,
-  "updatedAt": "2023-11-25T17:33:00Z",
+  "updatedAt": "2026-12-13T11:21:34Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/3881"
 }

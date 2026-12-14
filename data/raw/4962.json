@@ -17,7 +17,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Add threading support to Scene Nodes",
-  "up": 118,
+  "up": 119,
   "updatedAt": "2024-02-18T00:51:27Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/4962"
 }

@@ -17,7 +17,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Show Scene camera preview in Game editor when not running",
-  "up": 6,
+  "up": 7,
   "updatedAt": "2025-04-12T16:05:21Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/11597"
 }

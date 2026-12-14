@@ -6,7 +6,7 @@
   },
   "assignees": 0,
   "closedAt": "2022-07-07T16:31:20Z",
-  "comments": 20,
+  "comments": 21,
   "createdAt": "2021-03-14T22:41:15Z",
   "down": 0,
   "labels": [
@@ -19,6 +19,6 @@
   "stateReason": "NOT_PLANNED",
   "title": "Add support for loading and saving AVIF images",
   "up": 9,
-  "updatedAt": "2025-05-11T16:04:14Z",
+  "updatedAt": "2026-12-07T22:20:09Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/2461"
 }

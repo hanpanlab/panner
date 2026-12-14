@@ -17,7 +17,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "GDScript: Expand UNREACHABLE_CODE to some statements after `continue`/`break`",
-  "up": 6,
+  "up": 7,
   "updatedAt": "2026-10-19T22:48:55Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/15671"
 }

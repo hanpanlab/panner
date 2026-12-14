@@ -17,7 +17,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Add union types to Typed GDScript",
-  "up": 419,
+  "up": 420,
   "updatedAt": "2026-09-29T12:58:39Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/737"
 }

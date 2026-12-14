@@ -17,7 +17,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Implement a null-coalescing operator (`??`)",
-  "up": 181,
+  "up": 182,
   "updatedAt": "2026-10-01T22:19:14Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/1321"
 }

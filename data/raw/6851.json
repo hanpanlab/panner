@@ -17,7 +17,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Add static signals in GDScript",
-  "up": 89,
+  "up": 90,
   "updatedAt": "2026-06-02T00:37:14Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/6851"
 }

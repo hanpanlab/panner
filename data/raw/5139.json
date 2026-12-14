@@ -17,7 +17,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Add a CarouselButton node",
-  "up": 23,
+  "up": 24,
   "updatedAt": "2026-06-12T18:21:30Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/5139"
 }

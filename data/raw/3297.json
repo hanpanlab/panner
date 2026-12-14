@@ -19,7 +19,7 @@
   "state": "CLOSED",
   "stateReason": "COMPLETED",
   "title": "Allow to control the Camera 3D in \"Preview\" mode",
-  "up": 26,
+  "up": 27,
   "updatedAt": "2026-03-15T14:15:36Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/3297"
 }

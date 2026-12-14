@@ -17,7 +17,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Add mouse_default_cursor_shape to Theme editor as option",
-  "up": 1,
+  "up": 2,
   "updatedAt": "2026-04-29T17:30:37Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/14727"
 }

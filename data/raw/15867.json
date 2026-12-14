@@ -1,0 +1,23 @@
+{
+  "answers": {
+    "core": null,
+    "format": "form2026",
+    "workaround": null
+  },
+  "assignees": 0,
+  "closedAt": "2026-12-11T19:38:12Z",
+  "comments": 1,
+  "createdAt": "2026-12-11T19:36:38Z",
+  "down": 0,
+  "labels": [
+    "archived"
+  ],
+  "milestone": null,
+  "number": 15867,
+  "state": "CLOSED",
+  "stateReason": "COMPLETED",
+  "title": "Allow spinboxes to have their context menus disabled (like with the string edit controls",
+  "up": 0,
+  "updatedAt": "2026-12-13T18:59:39Z",
+  "url": "https://github.com/godotengine/godot-proposals/issues/15867"
+}

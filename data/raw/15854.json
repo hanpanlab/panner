@@ -1,0 +1,24 @@
+{
+  "answers": {
+    "core": "This directly controls core 3D viewport input handling (`Node3DEditorViewport`) and interacts with private built-in gizmo hit-testing, so it cannot be cleanly or reliably implemented as an add-on. Adding a single boolean Editor Setting is minimal, backwards-compatible, and addresses a common UX pain point for developers coming from other 3D engines and DCC tools.",
+    "format": "form",
+    "workaround": "No. While `EditorPlugin._forward_3d_gui_input()` can intercept mouse events in the 3D viewport, the built-in transform gizmo hit-testing (`Node3DEditorViewport::_transform_gizmo_select()`) is private C++ editor code not exposed to GDScript/C#. A plugin cannot reliably distinguish between a click that hits a built-in gizmo arrow/plane/ring and a click that hits the selected node's mesh underneath it without re-implementing the entire gizmo hit-test math."
+  },
+  "assignees": 0,
+  "closedAt": null,
+  "comments": 1,
+  "createdAt": "2026-12-09T14:56:38Z",
+  "down": 0,
+  "labels": [
+    "topic:3d",
+    "topic:editor"
+  ],
+  "milestone": null,
+  "number": 15854,
+  "state": "OPEN",
+  "stateReason": null,
+  "title": "Add an Editor Setting to disable freeform transform when dragging directly on selected 3D nodes (require gizmo handles or Alt)",
+  "up": 0,
+  "updatedAt": "2026-12-09T15:18:03Z",
+  "url": "https://github.com/godotengine/godot-proposals/issues/15854"
+}

@@ -5,20 +5,21 @@
     "workaround": null
   },
   "assignees": 0,
-  "closedAt": null,
-  "comments": 1,
+  "closedAt": "2026-12-07T02:37:55Z",
+  "comments": 2,
   "createdAt": "2026-12-06T19:13:24Z",
   "down": 2,
   "labels": [
+    "archived",
     "topic:editor",
     "usability"
   ],
   "milestone": null,
   "number": 15844,
-  "state": "OPEN",
-  "stateReason": null,
+  "state": "CLOSED",
+  "stateReason": "COMPLETED",
   "title": "Allow there to be a project-wide checkbox toggle to remove referenced based copy and paste",
   "up": 0,
-  "updatedAt": "2026-12-06T21:12:28Z",
+  "updatedAt": "2026-12-07T11:15:05Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/15844"
 }

@@ -18,7 +18,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Default to Wayland display server on Linux",
-  "up": 0,
+  "up": 1,
   "updatedAt": "2026-02-21T02:18:37Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/11583"
 }

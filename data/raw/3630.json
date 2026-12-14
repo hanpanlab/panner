@@ -18,7 +18,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Implement a code formatter for GDScript in the script editor",
-  "up": 226,
+  "up": 227,
   "updatedAt": "2026-04-15T07:07:18Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/3630"
 }

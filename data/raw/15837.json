@@ -6,7 +6,7 @@
   },
   "assignees": 0,
   "closedAt": null,
-  "comments": 2,
+  "comments": 4,
   "createdAt": "2026-12-04T22:06:15Z",
   "down": 0,
   "labels": [
@@ -20,6 +20,6 @@
   "stateReason": null,
   "title": "Add code signing and notarization section to Compiling the Godot Editor for macOS",
   "up": 4,
-  "updatedAt": "2026-12-04T23:46:51Z",
+  "updatedAt": "2026-12-11T01:43:39Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/15837"
 }

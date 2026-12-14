@@ -9,13 +9,15 @@
   "comments": 0,
   "createdAt": "2026-12-05T11:48:17Z",
   "down": 0,
-  "labels": [],
+  "labels": [
+    "topic:shaders"
+  ],
   "milestone": null,
   "number": 15840,
   "state": "OPEN",
   "stateReason": null,
   "title": "Shader feature for ignoring fragment clipping when viewport is in wireframe mode",
   "up": 0,
-  "updatedAt": "2026-12-05T11:48:17Z",
+  "updatedAt": "2026-12-07T18:53:02Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/15840"
 }

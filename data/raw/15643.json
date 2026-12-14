@@ -17,7 +17,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Add ability to validate the syntax of all scripts in the project",
-  "up": 3,
+  "up": 4,
   "updatedAt": "2026-10-13T20:42:29Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/15643"
 }

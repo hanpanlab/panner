@@ -19,7 +19,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Improve accessibility features for keyboard navigation, UI scaling, TTS, voice recognition, colorblindness and subtitles",
-  "up": 74,
+  "up": 75,
   "updatedAt": "2025-04-08T17:52:52Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/983"
 }

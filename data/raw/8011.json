@@ -20,7 +20,7 @@
   "state": "CLOSED",
   "stateReason": "COMPLETED",
   "title": "Add support for .jxl, .flac .av1 encoding/decoding",
-  "up": 4,
+  "up": 5,
   "updatedAt": "2026-01-05T01:26:06Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/8011"
 }

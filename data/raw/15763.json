@@ -6,7 +6,7 @@
   },
   "assignees": 0,
   "closedAt": null,
-  "comments": 9,
+  "comments": 10,
   "createdAt": "2026-11-12T21:21:20Z",
   "down": 0,
   "labels": [
@@ -18,6 +18,6 @@
   "stateReason": null,
   "title": "Allow AspectRatioContainer to enforce a minsize to keep its AspectRatio",
   "up": 1,
-  "updatedAt": "2026-11-16T21:08:47Z",
+  "updatedAt": "2026-12-11T23:27:10Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/15763"
 }

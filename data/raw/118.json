@@ -18,7 +18,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Remove \"addon\" versus \"plugin\" inconsistencies by adopting a single name for both",
-  "up": 24,
+  "up": 25,
   "updatedAt": "2023-10-24T21:21:15Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/118"
 }

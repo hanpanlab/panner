@@ -6,7 +6,7 @@
   },
   "assignees": 0,
   "closedAt": null,
-  "comments": 3,
+  "comments": 4,
   "createdAt": "2026-01-28T19:17:23Z",
   "down": 0,
   "labels": [
@@ -19,6 +19,6 @@
   "stateReason": null,
   "title": "Implement hooks to customize 2D rendering (similar to RenderingCompositor in 3D)",
   "up": 5,
-  "updatedAt": "2026-12-04T19:13:42Z",
+  "updatedAt": "2026-12-07T19:35:23Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/14092"
 }

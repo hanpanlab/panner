@@ -18,7 +18,7 @@
   "state": "CLOSED",
   "stateReason": "NOT_PLANNED",
   "title": "Allow exporting Transforms as position/rotation/scale properties in the inspector",
-  "up": 5,
+  "up": 6,
   "updatedAt": "2026-02-10T00:20:39Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/13743"
 }

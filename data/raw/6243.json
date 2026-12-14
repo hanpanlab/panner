@@ -17,7 +17,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Implement `or` and `and` in await statements",
-  "up": 82,
+  "up": 83,
   "updatedAt": "2025-07-17T09:08:40Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/6243"
 }

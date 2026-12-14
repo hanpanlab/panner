@@ -6,7 +6,7 @@
   },
   "assignees": 0,
   "closedAt": null,
-  "comments": 66,
+  "comments": 67,
   "createdAt": "2021-09-12T02:19:42Z",
   "down": 0,
   "labels": [
@@ -19,6 +19,6 @@
   "stateReason": "REOPENED",
   "title": "Move video playback out of core and into an officially supported GDExtension",
   "up": 65,
-  "updatedAt": "2026-05-02T18:37:17Z",
+  "updatedAt": "2026-12-07T00:57:22Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/3286"
 }

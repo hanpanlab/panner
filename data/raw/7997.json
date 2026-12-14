@@ -10,6 +10,7 @@
   "createdAt": "2023-10-05T20:38:55Z",
   "down": 0,
   "labels": [
+    "archived",
     "topic:editor",
     "usability"
   ],
@@ -19,6 +20,6 @@
   "stateReason": "COMPLETED",
   "title": "Allow to disable script editor zoom shortcut",
   "up": 16,
-  "updatedAt": "2026-11-28T14:35:44Z",
+  "updatedAt": "2026-12-08T16:17:26Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/7997"
 }

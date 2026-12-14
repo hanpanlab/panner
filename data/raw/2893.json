@@ -17,7 +17,7 @@
   "state": "CLOSED",
   "stateReason": "COMPLETED",
   "title": "Add a container for flex-wrap style component positioning",
-  "up": 11,
+  "up": 12,
   "updatedAt": "2022-01-18T19:52:14Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/2893"
 }

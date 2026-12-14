@@ -1,0 +1,21 @@
+{
+  "answers": {
+    "core": null,
+    "format": "form2026",
+    "workaround": null
+  },
+  "assignees": 0,
+  "closedAt": null,
+  "comments": 0,
+  "createdAt": "2026-12-13T11:30:54Z",
+  "down": 0,
+  "labels": [],
+  "milestone": null,
+  "number": 15877,
+  "state": "OPEN",
+  "stateReason": null,
+  "title": "Allow customizing all shortcut and mouse bindings for 2D viewport navigation",
+  "up": 0,
+  "updatedAt": "2026-12-13T11:30:54Z",
+  "url": "https://github.com/godotengine/godot-proposals/issues/15877"
+}

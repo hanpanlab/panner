@@ -18,7 +18,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Add `OS.has_mouse_ui_hint()` to complement `OS.has_touchscreen_ui_hint()`",
-  "up": 1,
+  "up": 2,
   "updatedAt": "2022-07-19T14:43:06Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/4519"
 }

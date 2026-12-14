@@ -19,7 +19,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Allow us to strongly type packed scenes",
-  "up": 119,
+  "up": 122,
   "updatedAt": "2026-05-13T17:27:19Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/782"
 }

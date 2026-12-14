@@ -6,7 +6,7 @@
   },
   "assignees": 0,
   "closedAt": null,
-  "comments": 10,
+  "comments": 11,
   "createdAt": "2021-01-10T06:22:11Z",
   "down": 3,
   "labels": [
@@ -19,6 +19,6 @@
   "stateReason": null,
   "title": "Use mouse wheel scrolling/keyboard arrows to change number values in inspector",
   "up": 37,
-  "updatedAt": "2026-10-06T13:11:48Z",
+  "updatedAt": "2026-12-12T11:57:04Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/2099"
 }

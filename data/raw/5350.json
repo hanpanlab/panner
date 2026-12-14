@@ -8,7 +8,7 @@
   "closedAt": null,
   "comments": 4,
   "createdAt": "2022-09-06T04:37:28Z",
-  "down": 5,
+  "down": 6,
   "labels": [
     "breaks compat",
     "topic:rendering"

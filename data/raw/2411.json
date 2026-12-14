@@ -17,7 +17,7 @@
   "state": "CLOSED",
   "stateReason": "COMPLETED",
   "title": "Add `INT64_MAX`, `INT64_MIN`, etc. constants",
-  "up": 74,
+  "up": 75,
   "updatedAt": "2026-02-20T17:45:42Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/2411"
 }

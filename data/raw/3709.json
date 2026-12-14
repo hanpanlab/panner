@@ -17,7 +17,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Create configurable Joypad axis dead zones",
-  "up": 18,
+  "up": 19,
   "updatedAt": "2022-10-25T13:55:42Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/3709"
 }

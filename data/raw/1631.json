@@ -17,7 +17,7 @@
   "state": "OPEN",
   "stateReason": "REOPENED",
   "title": "Add GDScript support for defining virtual/prototype/must-override methods in base classes",
-  "up": 53,
+  "up": 54,
   "updatedAt": "2026-08-31T10:14:28Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/1631"
 }

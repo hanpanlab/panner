@@ -19,7 +19,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Animation tree UI improvements",
-  "up": 10,
+  "up": 11,
   "updatedAt": "2023-07-24T20:47:46Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/7361"
 }

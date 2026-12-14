@@ -19,7 +19,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Implement real-time vector graphics rendering (e.g. SVG, Rive)",
-  "up": 137,
+  "up": 138,
   "updatedAt": "2025-11-29T22:37:03Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/2924"
 }

@@ -18,7 +18,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Support Script Static Function Calls via ScriptExtension",
-  "up": 0,
+  "up": 1,
   "updatedAt": "2026-04-14T17:22:04Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/14614"
 }

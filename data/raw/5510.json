@@ -17,7 +17,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Add a Promise<T> type for asynchronous GDScript",
-  "up": 22,
+  "up": 23,
   "updatedAt": "2026-06-13T12:31:23Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/5510"
 }

@@ -6,7 +6,7 @@
   },
   "assignees": 0,
   "closedAt": null,
-  "comments": 2,
+  "comments": 3,
   "createdAt": "2020-10-16T08:01:10Z",
   "down": 0,
   "labels": [
@@ -19,6 +19,6 @@
   "stateReason": null,
   "title": "Add 3D gizmos for Node",
   "up": 0,
-  "updatedAt": "2023-02-24T02:59:33Z",
+  "updatedAt": "2026-12-11T01:08:39Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/1674"
 }

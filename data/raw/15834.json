@@ -6,10 +6,11 @@
   },
   "assignees": 0,
   "closedAt": null,
-  "comments": 1,
+  "comments": 3,
   "createdAt": "2026-12-03T20:41:20Z",
   "down": 0,
   "labels": [
+    "topic:editor",
     "topic:export"
   ],
   "milestone": null,
@@ -17,7 +18,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Warn user when trying to export project via command-line with wrong version of Godot",
-  "up": 3,
-  "updatedAt": "2026-12-04T10:21:56Z",
+  "up": 7,
+  "updatedAt": "2026-12-07T19:35:15Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/15834"
 }

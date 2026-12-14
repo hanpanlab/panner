@@ -1,0 +1,23 @@
+{
+  "answers": {
+    "core": null,
+    "format": "form2026",
+    "workaround": null
+  },
+  "assignees": 0,
+  "closedAt": null,
+  "comments": 0,
+  "createdAt": "2026-12-07T17:21:36Z",
+  "down": 0,
+  "labels": [
+    "topic:gui"
+  ],
+  "milestone": null,
+  "number": 15849,
+  "state": "OPEN",
+  "stateReason": null,
+  "title": "Add option to size RichTextLabel with visible characters",
+  "up": 0,
+  "updatedAt": "2026-12-08T15:58:31Z",
+  "url": "https://github.com/godotengine/godot-proposals/issues/15849"
+}

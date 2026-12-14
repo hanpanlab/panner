@@ -18,7 +18,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Make the length and tip location of 3D bones for skeletons accesible via a method in script",
-  "up": 4,
+  "up": 5,
   "updatedAt": "2022-12-07T16:56:56Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/5877"
 }

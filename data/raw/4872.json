@@ -17,7 +17,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Allow explicitly defining interfaces in GDScript",
-  "up": 600,
+  "up": 601,
   "updatedAt": "2026-09-30T21:02:08Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/4872"
 }

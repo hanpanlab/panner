@@ -18,7 +18,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Replace Linux I/O implementation with io_uring functions",
-  "up": 4,
+  "up": 5,
   "updatedAt": "2022-02-20T14:05:31Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/3823"
 }

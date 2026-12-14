@@ -17,7 +17,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Add \"apply changes to base scene\" option when disabling \"editable children\"",
-  "up": 175,
+  "up": 176,
   "updatedAt": "2026-11-23T11:59:45Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/7649"
 }

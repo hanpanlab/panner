@@ -19,7 +19,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Process only changed dependencies during reimport",
-  "up": 5,
+  "up": 6,
   "updatedAt": "2026-12-04T08:59:15Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/15174"
 }

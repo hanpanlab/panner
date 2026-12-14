@@ -17,7 +17,7 @@
   "state": "OPEN",
   "stateReason": "REOPENED",
   "title": "Add a reverse option to AudioStreamPlayer",
-  "up": 17,
+  "up": 18,
   "updatedAt": "2026-04-02T19:56:21Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/3207"
 }

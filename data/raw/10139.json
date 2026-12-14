@@ -19,7 +19,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Add an `@export_translation` annotation to mark an exported String as localizable",
-  "up": 4,
+  "up": 5,
   "updatedAt": "2026-08-03T21:58:23Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/10139"
 }

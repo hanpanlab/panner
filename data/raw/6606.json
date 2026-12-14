@@ -18,7 +18,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Allow custom data for individual tiles in a TileMap",
-  "up": 54,
+  "up": 55,
   "updatedAt": "2026-01-05T01:47:20Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/6606"
 }

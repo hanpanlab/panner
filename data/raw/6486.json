@@ -18,7 +18,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Implement persistent MeshInstance3D vertex colors on a per-instance basis",
-  "up": 10,
+  "up": 11,
   "updatedAt": "2023-06-16T18:48:41Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/6486"
 }

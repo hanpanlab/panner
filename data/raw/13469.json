@@ -18,7 +18,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Add autocompletion for connecting signals in the script editor (with mock-ups, working code)",
-  "up": 5,
+  "up": 6,
   "updatedAt": "2025-10-26T10:00:25Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/13469"
 }

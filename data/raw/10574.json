@@ -17,7 +17,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Add an AudioStreamPlayer property to adjust playback speed without affecting pitch",
-  "up": 12,
+  "up": 14,
   "updatedAt": "2025-03-25T20:07:13Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/10574"
 }

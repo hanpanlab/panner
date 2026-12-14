@@ -6,7 +6,7 @@
   },
   "assignees": 0,
   "closedAt": null,
-  "comments": 0,
+  "comments": 4,
   "createdAt": "2026-12-06T22:16:51Z",
   "down": 0,
   "labels": [
@@ -16,8 +16,8 @@
   "number": 15845,
   "state": "OPEN",
   "stateReason": null,
-  "title": "Improve (and document) editor cross-complication from macOS to Windows & Linux",
-  "up": 2,
-  "updatedAt": "2026-12-06T23:04:05Z",
+  "title": "Improve (and document) editor cross-compilation from macOS to Windows and Linux",
+  "up": 10,
+  "updatedAt": "2026-12-07T19:27:17Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/15845"
 }

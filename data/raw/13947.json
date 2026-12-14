@@ -17,7 +17,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Add project-level or theme-level token library to centralise values for styles",
-  "up": 13,
+  "up": 14,
   "updatedAt": "2026-04-28T14:55:30Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/13947"
 }

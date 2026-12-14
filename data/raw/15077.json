@@ -17,7 +17,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Improve the visual consistency of Godot editor icons",
-  "up": 37,
+  "up": 38,
   "updatedAt": "2026-07-06T20:58:25Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/15077"
 }

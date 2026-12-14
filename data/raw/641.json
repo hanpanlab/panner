@@ -17,7 +17,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Add public/private access modifiers to GDScript and autocompletion improvements",
-  "up": 326,
+  "up": 327,
   "updatedAt": "2026-09-29T13:01:01Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/641"
 }

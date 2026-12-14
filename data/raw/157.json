@@ -17,7 +17,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Add literal quoted strings with embedded variables (f-strings) to GDScript",
-  "up": 333,
+  "up": 334,
   "updatedAt": "2026-07-11T18:43:19Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/157"
 }

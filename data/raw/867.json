@@ -17,7 +17,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Implement a Set primitive to complement Dictionary and Array",
-  "up": 294,
+  "up": 295,
   "updatedAt": "2026-02-18T17:02:43Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/867"
 }

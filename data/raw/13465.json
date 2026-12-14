@@ -18,7 +18,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Allow reordering entries of exported Dictionaries",
-  "up": 1,
+  "up": 2,
   "updatedAt": "2025-10-30T12:16:34Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/13465"
 }

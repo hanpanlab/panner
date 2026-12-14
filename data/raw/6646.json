@@ -20,7 +20,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Add WebGPU support",
-  "up": 261,
+  "up": 263,
   "updatedAt": "2026-10-27T00:00:07Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/6646"
 }

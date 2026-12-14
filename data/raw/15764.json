@@ -6,7 +6,7 @@
   },
   "assignees": 0,
   "closedAt": null,
-  "comments": 1,
+  "comments": 3,
   "createdAt": "2026-11-12T23:25:03Z",
   "down": 0,
   "labels": [
@@ -20,6 +20,6 @@
   "stateReason": null,
   "title": "Adding Keyboard shortcuts for Visual Shader graph",
   "up": 0,
-  "updatedAt": "2026-11-13T00:15:19Z",
+  "updatedAt": "2026-12-11T19:51:34Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/15764"
 }

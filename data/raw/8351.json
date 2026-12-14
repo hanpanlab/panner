@@ -17,7 +17,7 @@
   "state": "CLOSED",
   "stateReason": "COMPLETED",
   "title": "Add an editor setting to disable switching to script editor after connecting a signal",
-  "up": 3,
+  "up": 4,
   "updatedAt": "2024-03-12T13:25:58Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/8351"
 }

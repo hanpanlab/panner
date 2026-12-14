@@ -17,7 +17,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Filesystem Panel : Allow file list to wrap into multiple vertical columns",
-  "up": 7,
+  "up": 8,
   "updatedAt": "2026-02-07T10:42:29Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/10344"
 }

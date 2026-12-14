@@ -17,7 +17,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Add a safe navigation operator/optional chaining to GDScript",
-  "up": 128,
+  "up": 129,
   "updatedAt": "2025-04-02T18:18:20Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/1902"
 }

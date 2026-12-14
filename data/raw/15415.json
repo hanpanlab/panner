@@ -17,7 +17,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Enhance script editor diagnostic hover tooltips with severity icons, copy button, and quick-fix code actions",
-  "up": 18,
+  "up": 19,
   "updatedAt": "2026-09-08T17:13:26Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/15415"
 }

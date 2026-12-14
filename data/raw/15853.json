@@ -1,0 +1,23 @@
+{
+  "answers": {
+    "core": null,
+    "format": "form2026",
+    "workaround": null
+  },
+  "assignees": 0,
+  "closedAt": null,
+  "comments": 0,
+  "createdAt": "2026-12-09T14:49:06Z",
+  "down": 0,
+  "labels": [
+    "topic:gdscript"
+  ],
+  "milestone": null,
+  "number": 15853,
+  "state": "OPEN",
+  "stateReason": null,
+  "title": "GDScript: Unify tree walking to isolate parts of the compilation analysis",
+  "up": 0,
+  "updatedAt": "2026-12-10T11:12:49Z",
+  "url": "https://github.com/godotengine/godot-proposals/issues/15853"
+}

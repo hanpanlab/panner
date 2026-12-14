@@ -1,0 +1,21 @@
+{
+  "answers": {
+    "core": null,
+    "format": "form2026",
+    "workaround": null
+  },
+  "assignees": 0,
+  "closedAt": null,
+  "comments": 0,
+  "createdAt": "2026-12-13T08:50:11Z",
+  "down": 0,
+  "labels": [],
+  "milestone": null,
+  "number": 15874,
+  "state": "OPEN",
+  "stateReason": null,
+  "title": "Add percent-based outline and shadow size options for Labels and RichTextLabels",
+  "up": 0,
+  "updatedAt": "2026-12-13T08:50:11Z",
+  "url": "https://github.com/godotengine/godot-proposals/issues/15874"
+}

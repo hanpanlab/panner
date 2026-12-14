@@ -8,7 +8,7 @@
   "closedAt": null,
   "comments": 19,
   "createdAt": "2022-03-25T06:57:59Z",
-  "down": 13,
+  "down": 14,
   "labels": [
     "breaks compat",
     "topic:gdscript"

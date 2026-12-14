@@ -19,7 +19,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Improve shadow rendering performance by rendering static shadows and dynamic shadows separately for each light",
-  "up": 45,
+  "up": 46,
   "updatedAt": "2026-02-03T16:40:14Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/4635"
 }

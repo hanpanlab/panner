@@ -18,7 +18,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Allow to get multiple coordinates of vectors at the same time (swizzling)",
-  "up": 69,
+  "up": 70,
   "updatedAt": "2026-01-21T22:20:23Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/727"
 }

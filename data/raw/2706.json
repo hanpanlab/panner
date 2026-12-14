@@ -6,7 +6,7 @@
   },
   "assignees": 0,
   "closedAt": "2022-01-28T03:20:18Z",
-  "comments": 7,
+  "comments": 9,
   "createdAt": "2021-05-10T02:53:15Z",
   "down": 0,
   "labels": [
@@ -19,6 +19,6 @@
   "stateReason": "COMPLETED",
   "title": "Allow panning with the right mouse button in the new TileMap editor",
   "up": 2,
-  "updatedAt": "2024-03-18T16:58:48Z",
+  "updatedAt": "2026-12-13T19:00:06Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/2706"
 }
