@@ -18,7 +18,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Allow multi-file importing for Atlas/TileSet assembly",
-  "up": 2,
+  "up": 3,
   "updatedAt": "2025-10-20T14:46:10Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/13429"
 }

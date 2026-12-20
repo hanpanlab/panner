@@ -18,7 +18,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "GDScript: Consider being a coroutine part of the signature and allow marking abstract functions as coroutine",
-  "up": 5,
+  "up": 6,
   "updatedAt": "2026-12-04T22:38:38Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/15822"
 }

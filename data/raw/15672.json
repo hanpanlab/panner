@@ -6,7 +6,7 @@
   },
   "assignees": 0,
   "closedAt": null,
-  "comments": 1,
+  "comments": 2,
   "createdAt": "2026-10-19T13:01:00Z",
   "down": 0,
   "labels": [
@@ -19,6 +19,6 @@
   "stateReason": null,
   "title": "Add support for lazily downloaded resources",
   "up": 9,
-  "updatedAt": "2026-10-19T13:18:59Z",
+  "updatedAt": "2026-12-16T17:04:41Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/15672"
 }

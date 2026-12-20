@@ -5,7 +5,7 @@
     "workaround": "At best you can draw a second arrow."
   },
   "assignees": 0,
-  "closedAt": null,
+  "closedAt": "2026-12-16T15:35:37Z",
   "comments": 0,
   "createdAt": "2025-08-07T19:02:33Z",
   "down": 0,
@@ -13,12 +13,12 @@
     "topic:2d",
     "topic:editor"
   ],
-  "milestone": null,
+  "milestone": "4.9",
   "number": 12961,
-  "state": "OPEN",
-  "stateReason": null,
+  "state": "CLOSED",
+  "stateReason": "COMPLETED",
   "title": "Move one-way arrow of CollisionPolygon2D to its geometric center",
   "up": 1,
-  "updatedAt": "2026-11-30T15:13:25Z",
+  "updatedAt": "2026-12-16T15:35:37Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/12961"
 }

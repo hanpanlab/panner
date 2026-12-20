@@ -17,7 +17,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Unify Control and Container nodes, allow children to pick the behavior",
-  "up": 79,
+  "up": 80,
   "updatedAt": "2026-08-05T13:31:31Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/14222"
 }

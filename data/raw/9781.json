@@ -17,7 +17,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Expose StandardMaterial3D conversion to ShaderMaterial to scripting",
-  "up": 18,
+  "up": 19,
   "updatedAt": "2025-03-13T14:19:49Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/9781"
 }

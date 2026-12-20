@@ -18,7 +18,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Add scene pre/post save signals to EditorInterface",
-  "up": 3,
+  "up": 4,
   "updatedAt": "2026-09-18T16:47:37Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/15536"
 }

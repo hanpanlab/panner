@@ -19,7 +19,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Improvements to performance on directional shadow maps",
-  "up": 0,
+  "up": 1,
   "updatedAt": "2026-12-02T07:42:47Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/6948"
 }

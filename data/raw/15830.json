@@ -6,7 +6,7 @@
   },
   "assignees": 0,
   "closedAt": null,
-  "comments": 3,
+  "comments": 4,
   "createdAt": "2026-12-02T21:06:25Z",
   "down": 0,
   "labels": [
@@ -19,6 +19,6 @@
   "stateReason": null,
   "title": "Set C# as default language in the Attach Node Script dialog in Godot .NET",
   "up": 0,
-  "updatedAt": "2026-12-07T18:52:23Z",
+  "updatedAt": "2026-12-15T14:55:41Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/15830"
 }

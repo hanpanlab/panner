@@ -6,7 +6,7 @@
   },
   "assignees": 0,
   "closedAt": null,
-  "comments": 1,
+  "comments": 2,
   "createdAt": "2026-05-08T06:46:29Z",
   "down": 0,
   "labels": [
@@ -19,6 +19,6 @@
   "stateReason": null,
   "title": "Add option to allow automatic reloading of `.gdshader` files on external change when the editor is unfocused",
   "up": 5,
-  "updatedAt": "2026-05-12T01:11:41Z",
+  "updatedAt": "2026-12-14T21:18:08Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/14800"
 }

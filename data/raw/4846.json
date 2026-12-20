@@ -20,7 +20,7 @@
   "state": "OPEN",
   "stateReason": "REOPENED",
   "title": "Add an editor setting to enable border-less mode on Windows and Linux (client-side decorations)",
-  "up": 62,
+  "up": 63,
   "updatedAt": "2026-04-25T07:40:13Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/4846"
 }

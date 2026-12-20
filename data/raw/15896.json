@@ -1,0 +1,24 @@
+{
+  "answers": {
+    "core": null,
+    "format": "form2026",
+    "workaround": null
+  },
+  "assignees": 0,
+  "closedAt": null,
+  "comments": 2,
+  "createdAt": "2026-12-16T18:38:54Z",
+  "down": 0,
+  "labels": [
+    "topic:editor",
+    "usability"
+  ],
+  "milestone": null,
+  "number": 15896,
+  "state": "OPEN",
+  "stateReason": null,
+  "title": "Change \"Select a Node\" dialogue to automatically scroll to the selected node",
+  "up": 5,
+  "updatedAt": "2026-12-18T00:05:48Z",
+  "url": "https://github.com/godotengine/godot-proposals/issues/15896"
+}

@@ -17,7 +17,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Expose current internal random number generator seed to scripts",
-  "up": 5,
+  "up": 6,
   "updatedAt": "2023-03-02T20:49:31Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/5615"
 }

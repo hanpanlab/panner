@@ -6,7 +6,7 @@
   },
   "assignees": 0,
   "closedAt": null,
-  "comments": 6,
+  "comments": 8,
   "createdAt": "2026-05-28T07:51:00Z",
   "down": 0,
   "labels": [
@@ -18,6 +18,6 @@
   "stateReason": null,
   "title": "Unified external editor configuration for all file types",
   "up": 12,
-  "updatedAt": "2026-07-31T22:14:10Z",
+  "updatedAt": "2026-12-16T05:30:28Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/14924"
 }

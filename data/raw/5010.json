@@ -17,7 +17,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Implement a Sandbox mode",
-  "up": 160,
+  "up": 161,
   "updatedAt": "2025-11-09T19:01:38Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/5010"
 }

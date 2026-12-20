@@ -18,7 +18,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Disable application pipeline cache by default (except on Android)",
-  "up": 2,
+  "up": 3,
   "updatedAt": "2026-12-11T21:58:36Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/15859"
 }

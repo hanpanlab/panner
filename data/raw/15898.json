@@ -1,0 +1,23 @@
+{
+  "answers": {
+    "core": null,
+    "format": "form2026",
+    "workaround": null
+  },
+  "assignees": 0,
+  "closedAt": null,
+  "comments": 4,
+  "createdAt": "2026-12-17T10:46:58Z",
+  "down": 0,
+  "labels": [
+    "topic:gui"
+  ],
+  "milestone": null,
+  "number": 15898,
+  "state": "OPEN",
+  "stateReason": null,
+  "title": "Improve UX of theming internal `Control` nodes",
+  "up": 3,
+  "updatedAt": "2026-12-18T10:21:05Z",
+  "url": "https://github.com/godotengine/godot-proposals/issues/15898"
+}

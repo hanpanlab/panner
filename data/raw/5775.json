@@ -18,7 +18,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Streamline editing of Dictionaries in Inspector",
-  "up": 95,
+  "up": 96,
   "updatedAt": "2026-11-27T13:45:09Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/5775"
 }

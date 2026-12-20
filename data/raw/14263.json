@@ -13,12 +13,12 @@
     "platform:android",
     "topic:platforms"
   ],
-  "milestone": "4.8",
+  "milestone": "4.x",
   "number": 14263,
   "state": "OPEN",
   "stateReason": null,
   "title": "Android Storage Access Framework usage for Images",
   "up": 3,
-  "updatedAt": "2026-07-08T06:15:47Z",
+  "updatedAt": "2026-12-17T14:52:08Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/14263"
 }

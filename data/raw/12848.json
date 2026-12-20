@@ -18,7 +18,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Allow Multiple Rows of Tabs in the Opened Scene Tabs Section",
-  "up": 9,
+  "up": 10,
   "updatedAt": "2025-07-24T00:06:12Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/12848"
 }

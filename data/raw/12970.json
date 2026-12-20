@@ -17,7 +17,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Add `@export_readonly` annotation as a shorthand to export read-only properties in the inspector",
-  "up": 23,
+  "up": 24,
   "updatedAt": "2026-02-23T22:51:48Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/12970"
 }

@@ -13,12 +13,12 @@
     "topic:core",
     "topic:gui"
   ],
-  "milestone": "4.8",
+  "milestone": "4.x",
   "number": 7061,
   "state": "OPEN",
   "stateReason": null,
   "title": "Use human-readable unique names for internal nodes for improved readability",
   "up": 12,
-  "updatedAt": "2026-06-25T13:45:25Z",
+  "updatedAt": "2026-12-17T14:52:17Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/7061"
 }

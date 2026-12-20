@@ -18,7 +18,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Consistent 'Aerial Perspective' fog appearance at large scales",
-  "up": 1,
+  "up": 2,
   "updatedAt": "2026-06-22T18:47:44Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/15052"
 }

@@ -19,7 +19,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Use Finder icon on macOS to represent native file manager",
-  "up": 6,
+  "up": 7,
   "updatedAt": "2026-11-24T19:28:32Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/15778"
 }

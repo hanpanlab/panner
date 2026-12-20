@@ -18,7 +18,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Add a Trail2D node",
-  "up": 8,
+  "up": 9,
   "updatedAt": "2026-02-19T14:20:08Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/6145"
 }

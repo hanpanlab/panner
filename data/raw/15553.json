@@ -6,18 +6,18 @@
   },
   "assignees": 0,
   "closedAt": null,
-  "comments": 0,
+  "comments": 1,
   "createdAt": "2026-09-20T15:23:48Z",
   "down": 0,
   "labels": [
     "topic:network"
   ],
-  "milestone": null,
+  "milestone": "5.0",
   "number": 15553,
   "state": "OPEN",
-  "stateReason": null,
-  "title": "Deprecate `JSONRPC`",
-  "up": 11,
-  "updatedAt": "2026-09-20T15:25:34Z",
+  "stateReason": "REOPENED",
+  "title": "[5.x] Remove `JSONRPC` from the public API",
+  "up": 12,
+  "updatedAt": "2026-12-14T17:42:20Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/15553"
 }

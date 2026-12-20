@@ -12,12 +12,12 @@
   "labels": [
     "topic:editor"
   ],
-  "milestone": "4.6",
+  "milestone": "4.x",
   "number": 10068,
   "state": "OPEN",
   "stateReason": null,
   "title": "Make floating-point values in the inspector more permissive",
   "up": 5,
-  "updatedAt": "2025-06-21T03:43:53Z",
+  "updatedAt": "2026-12-17T14:51:32Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/10068"
 }

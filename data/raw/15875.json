@@ -5,19 +5,19 @@
     "workaround": null
   },
   "assignees": 0,
-  "closedAt": null,
+  "closedAt": "2026-12-15T16:49:55Z",
   "comments": 0,
   "createdAt": "2026-12-13T09:00:51Z",
   "down": 0,
   "labels": [
     "topic:editor"
   ],
-  "milestone": null,
+  "milestone": "4.9",
   "number": 15875,
-  "state": "OPEN",
-  "stateReason": null,
+  "state": "CLOSED",
+  "stateReason": "COMPLETED",
   "title": "When resetting a node's name, reflect the `class_name`.",
   "up": 0,
-  "updatedAt": "2026-12-13T14:09:17Z",
+  "updatedAt": "2026-12-15T16:49:55Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/15875"
 }

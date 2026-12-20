@@ -6,7 +6,7 @@
   },
   "assignees": 0,
   "closedAt": null,
-  "comments": 8,
+  "comments": 9,
   "createdAt": "2025-11-08T22:44:03Z",
   "down": 0,
   "labels": [
@@ -17,7 +17,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Support for awaiting multiple signals/coroutines with new `all` and `any` functions",
-  "up": 11,
-  "updatedAt": "2026-12-08T11:24:08Z",
+  "up": 12,
+  "updatedAt": "2026-12-15T16:32:30Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/13597"
 }

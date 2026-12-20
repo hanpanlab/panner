@@ -17,7 +17,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Add generic parameters to allow strongly typing for collections",
-  "up": 221,
+  "up": 222,
   "updatedAt": "2026-09-29T13:02:14Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/1207"
 }

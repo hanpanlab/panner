@@ -17,7 +17,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Add Type Hints for PackedScene based on the root node type",
-  "up": 34,
+  "up": 35,
   "updatedAt": "2025-11-25T10:49:28Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/12870"
 }

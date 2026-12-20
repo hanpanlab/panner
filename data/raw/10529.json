@@ -19,7 +19,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Implement a way for EditorPlugins to get 2D Editor Grid Snap",
-  "up": 4,
+  "up": 5,
   "updatedAt": "2025-01-03T16:26:48Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/10529"
 }

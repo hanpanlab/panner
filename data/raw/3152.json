@@ -18,7 +18,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Add a way to recover scene's exported values with old variable names",
-  "up": 23,
+  "up": 24,
   "updatedAt": "2025-01-21T09:19:10Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/3152"
 }

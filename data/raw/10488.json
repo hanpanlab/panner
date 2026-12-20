@@ -17,7 +17,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Add a small, baseline WebAssembly interpreter to Godot",
-  "up": 14,
+  "up": 15,
   "updatedAt": "2025-03-04T05:25:24Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/10488"
 }

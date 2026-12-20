@@ -6,7 +6,7 @@
   },
   "assignees": 0,
   "closedAt": null,
-  "comments": 3,
+  "comments": 4,
   "createdAt": "2026-09-27T14:49:22Z",
   "down": 1,
   "labels": [
@@ -19,6 +19,6 @@
   "stateReason": null,
   "title": "Add N64-style 3-point filtering support",
   "up": 0,
-  "updatedAt": "2026-09-27T20:17:30Z",
+  "updatedAt": "2026-12-15T21:24:40Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/15578"
 }

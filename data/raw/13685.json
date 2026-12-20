@@ -17,7 +17,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Editor option to add nodes to scene as siblings",
-  "up": 6,
+  "up": 7,
   "updatedAt": "2026-09-21T16:56:48Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/13685"
 }

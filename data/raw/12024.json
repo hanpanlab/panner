@@ -18,7 +18,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Make the Godot Flatpak an official Godot distribution",
-  "up": 1,
+  "up": 2,
   "updatedAt": "2026-09-13T21:37:22Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/12024"
 }

@@ -6,7 +6,7 @@
   },
   "assignees": 0,
   "closedAt": null,
-  "comments": 20,
+  "comments": 21,
   "createdAt": "2020-05-02T04:45:02Z",
   "down": 0,
   "labels": [
@@ -20,6 +20,6 @@
   "stateReason": null,
   "title": "Allow us to strongly type packed scenes",
   "up": 122,
-  "updatedAt": "2026-05-13T17:27:19Z",
+  "updatedAt": "2026-12-18T01:47:15Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/782"
 }

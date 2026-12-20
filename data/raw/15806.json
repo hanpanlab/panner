@@ -15,7 +15,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Change the default viewport size to 640x360 and set the default window size override to 1280x720",
-  "up": 4,
+  "up": 5,
   "updatedAt": "2026-11-27T15:02:23Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/15806"
 }

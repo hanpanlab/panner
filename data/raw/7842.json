@@ -18,7 +18,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Expose a zero allocation API to Godot C# bindings",
-  "up": 341,
+  "up": 342,
   "updatedAt": "2025-09-07T14:05:42Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/7842"
 }

@@ -17,7 +17,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Add final frame compositor callback",
-  "up": 6,
+  "up": 7,
   "updatedAt": "2026-04-25T04:55:01Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/14716"
 }

@@ -6,7 +6,7 @@
   },
   "assignees": 0,
   "closedAt": null,
-  "comments": 20,
+  "comments": 21,
   "createdAt": "2023-10-29T21:15:07Z",
   "down": 0,
   "labels": [
@@ -19,6 +19,6 @@
   "stateReason": null,
   "title": "Add a project setting to enable deferred rendering",
   "up": 73,
-  "updatedAt": "2025-05-09T05:04:27Z",
+  "updatedAt": "2026-12-16T17:35:57Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/8295"
 }

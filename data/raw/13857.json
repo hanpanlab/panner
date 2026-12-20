@@ -12,12 +12,12 @@
   "labels": [
     "topic:3d"
   ],
-  "milestone": null,
+  "milestone": "4.9",
   "number": 13857,
   "state": "OPEN",
   "stateReason": null,
   "title": "Add a method to get the number of vertices and indices from SurfaceTool",
   "up": 1,
-  "updatedAt": "2026-09-18T18:21:18Z",
+  "updatedAt": "2026-12-19T17:28:38Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/13857"
 }

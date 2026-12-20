@@ -1,0 +1,26 @@
+{
+  "answers": {
+    "core": "It changes the renderer's shadow passes.\n\nDemo project and benchmark: https://github.com/shteren1/static-shadow-demo",
+    "format": "form",
+    "workaround": "No. Shadow passes and caster lists are internal to the renderer."
+  },
+  "assignees": 0,
+  "closedAt": "2026-12-16T23:35:04Z",
+  "comments": 1,
+  "createdAt": "2026-12-16T09:58:16Z",
+  "down": 1,
+  "labels": [
+    "archived",
+    "performance",
+    "topic:3d",
+    "topic:rendering"
+  ],
+  "milestone": null,
+  "number": 15892,
+  "state": "CLOSED",
+  "stateReason": "COMPLETED",
+  "title": "Add a static shadow cache for directional lights (Mobile renderer)",
+  "up": 0,
+  "updatedAt": "2026-12-16T23:35:09Z",
+  "url": "https://github.com/godotengine/godot-proposals/issues/15892"
+}

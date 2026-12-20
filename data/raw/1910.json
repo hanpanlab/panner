@@ -19,7 +19,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Add EditorCanvasGizmoPlugin for 2D (similar to 3D's SpatialEditorGizmoPlugin)",
-  "up": 48,
+  "up": 49,
   "updatedAt": "2025-11-17T18:16:00Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/1910"
 }

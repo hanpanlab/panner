@@ -17,7 +17,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Allow right clicking in `PopupMenu` to select an option but keep the menu open",
-  "up": 5,
+  "up": 6,
   "updatedAt": "2021-08-10T22:40:18Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/3090"
 }

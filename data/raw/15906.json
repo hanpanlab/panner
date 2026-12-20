@@ -1,0 +1,21 @@
+{
+  "answers": {
+    "core": null,
+    "format": "form2026",
+    "workaround": null
+  },
+  "assignees": 0,
+  "closedAt": null,
+  "comments": 1,
+  "createdAt": "2026-12-18T16:46:37Z",
+  "down": 0,
+  "labels": [],
+  "milestone": null,
+  "number": 15906,
+  "state": "OPEN",
+  "stateReason": null,
+  "title": "Improve low-level Server APIs (RenderingServer & PhysicsServer3D) for high-throughput external ECS workflows",
+  "up": 0,
+  "updatedAt": "2026-12-18T20:35:29Z",
+  "url": "https://github.com/godotengine/godot-proposals/issues/15906"
+}

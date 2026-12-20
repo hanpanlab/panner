@@ -17,7 +17,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Make Godot instantiable so it can run multiple projects within a single process",
-  "up": 25,
+  "up": 26,
   "updatedAt": "2023-10-19T10:36:46Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/8151"
 }

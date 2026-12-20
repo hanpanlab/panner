@@ -1,0 +1,23 @@
+{
+  "answers": {
+    "core": null,
+    "format": "form2026",
+    "workaround": null
+  },
+  "assignees": 0,
+  "closedAt": null,
+  "comments": 5,
+  "createdAt": "2026-12-14T10:55:28Z",
+  "down": 0,
+  "labels": [
+    "topic:core"
+  ],
+  "milestone": null,
+  "number": 15883,
+  "state": "OPEN",
+  "stateReason": null,
+  "title": "[5.0] Make is_instance_valid accept Object instead of Variant",
+  "up": 0,
+  "updatedAt": "2026-12-15T14:33:23Z",
+  "url": "https://github.com/godotengine/godot-proposals/issues/15883"
+}

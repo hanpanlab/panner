@@ -19,7 +19,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Deprecate `set_script` to make object's types deterministic",
-  "up": 26,
+  "up": 27,
   "updatedAt": "2026-09-24T16:13:56Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/15451"
 }

@@ -18,7 +18,7 @@
   "state": "OPEN",
   "stateReason": "REOPENED",
   "title": "Add property prediction and interpolation, and a way to capture MultiplayerSynchronization events",
-  "up": 79,
+  "up": 80,
   "updatedAt": "2025-11-28T16:09:45Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/7280"
 }

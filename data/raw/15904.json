@@ -1,0 +1,23 @@
+{
+  "answers": {
+    "core": null,
+    "format": "form2026",
+    "workaround": null
+  },
+  "assignees": 0,
+  "closedAt": null,
+  "comments": 0,
+  "createdAt": "2026-12-18T14:53:48Z",
+  "down": 0,
+  "labels": [
+    "topic:particles"
+  ],
+  "milestone": null,
+  "number": 15904,
+  "state": "OPEN",
+  "stateReason": null,
+  "title": "Add optional curl-noise turbulence support to CPUParticles3D",
+  "up": 1,
+  "updatedAt": "2026-12-19T10:23:31Z",
+  "url": "https://github.com/godotengine/godot-proposals/issues/15904"
+}

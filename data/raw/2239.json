@@ -18,7 +18,7 @@
   "state": "CLOSED",
   "stateReason": "COMPLETED",
   "title": "Add DLSS 2.0 support",
-  "up": 5,
+  "up": 6,
   "updatedAt": "2026-03-13T02:53:28Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/2239"
 }

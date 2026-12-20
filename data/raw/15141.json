@@ -19,7 +19,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Improve UI for mobile editor: popups should fullscreen on small screens",
-  "up": 5,
+  "up": 6,
   "updatedAt": "2026-07-24T15:46:14Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/15141"
 }

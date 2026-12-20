@@ -18,7 +18,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "GDScript: Expand `UNREACHABLE_CODE` to all unreachable statements and use LSP to style as faded",
-  "up": 4,
+  "up": 5,
   "updatedAt": "2026-08-18T01:00:48Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/15393"
 }

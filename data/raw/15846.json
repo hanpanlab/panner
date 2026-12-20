@@ -17,7 +17,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Make Variant a tagged union using C# 15",
-  "up": 2,
+  "up": 3,
   "updatedAt": "2026-12-08T22:01:49Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/15846"
 }

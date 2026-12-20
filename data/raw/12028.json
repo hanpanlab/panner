@@ -15,12 +15,12 @@
     "topic:input",
     "usability"
   ],
-  "milestone": "4.8",
+  "milestone": "4.x",
   "number": 12028,
   "state": "OPEN",
   "stateReason": "REOPENED",
   "title": "Android Editor: Improve access to coding symbols",
   "up": 3,
-  "updatedAt": "2026-04-30T18:05:23Z",
+  "updatedAt": "2026-12-17T14:52:11Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/12028"
 }

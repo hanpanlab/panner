@@ -17,7 +17,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Signals for \"is_colliding\" and exclusions editing (nodes/groups) from Inspector for RayCast 2d",
-  "up": 3,
+  "up": 4,
   "updatedAt": "2024-02-04T03:42:17Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/5170"
 }

@@ -6,7 +6,7 @@
   },
   "assignees": 0,
   "closedAt": null,
-  "comments": 9,
+  "comments": 10,
   "createdAt": "2023-07-22T16:42:42Z",
   "down": 0,
   "labels": [
@@ -17,7 +17,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Add vertical and horizontal alignment to TextEdit",
-  "up": 31,
-  "updatedAt": "2026-03-25T00:02:18Z",
+  "up": 32,
+  "updatedAt": "2026-12-18T04:49:07Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/7352"
 }

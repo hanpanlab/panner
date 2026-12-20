@@ -6,7 +6,7 @@
   },
   "assignees": 0,
   "closedAt": null,
-  "comments": 0,
+  "comments": 1,
   "createdAt": "2026-12-13T23:17:41Z",
   "down": 0,
   "labels": [],
@@ -16,6 +16,6 @@
   "stateReason": null,
   "title": "Pegar y reemplazar nodo 3D/2D",
   "up": 1,
-  "updatedAt": "2026-12-13T23:19:56Z",
+  "updatedAt": "2026-12-14T14:34:48Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/15881"
 }

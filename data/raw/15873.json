@@ -5,17 +5,19 @@
     "workaround": null
   },
   "assignees": 0,
-  "closedAt": null,
-  "comments": 1,
+  "closedAt": "2026-12-15T22:19:17Z",
+  "comments": 2,
   "createdAt": "2026-12-13T02:51:04Z",
   "down": 0,
-  "labels": [],
+  "labels": [
+    "archived"
+  ],
   "milestone": null,
   "number": 15873,
-  "state": "OPEN",
-  "stateReason": null,
+  "state": "CLOSED",
+  "stateReason": "COMPLETED",
   "title": "Expose a \"Editor Quick Open Dialog\" for plugins",
-  "up": 1,
-  "updatedAt": "2026-12-13T11:41:18Z",
+  "up": 2,
+  "updatedAt": "2026-12-15T22:20:09Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/15873"
 }

@@ -6,7 +6,7 @@
   },
   "assignees": 0,
   "closedAt": null,
-  "comments": 13,
+  "comments": 15,
   "createdAt": "2020-10-25T09:49:56Z",
   "down": 0,
   "labels": [
@@ -18,6 +18,6 @@
   "stateReason": null,
   "title": "Add Convolution Reverb audio effect that takes a WAV Impulse Response file as input",
   "up": 21,
-  "updatedAt": "2026-09-08T09:01:43Z",
+  "updatedAt": "2026-12-19T18:35:46Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/1721"
 }

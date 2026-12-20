@@ -17,7 +17,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Extend the import functionality to automatically import atlases",
-  "up": 0,
+  "up": 1,
   "updatedAt": "2021-11-13T04:31:36Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/3530"
 }

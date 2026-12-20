@@ -18,7 +18,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Add a Default Texture Filter project setting for BaseMaterial3D, SpriteBase3D and Label3D",
-  "up": 44,
+  "up": 45,
   "updatedAt": "2026-01-22T21:44:16Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/5228"
 }

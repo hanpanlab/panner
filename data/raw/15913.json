@@ -1,0 +1,21 @@
+{
+  "answers": {
+    "core": null,
+    "format": "form2026",
+    "workaround": null
+  },
+  "assignees": 0,
+  "closedAt": null,
+  "comments": 0,
+  "createdAt": "2026-12-20T00:01:35Z",
+  "down": 0,
+  "labels": [],
+  "milestone": null,
+  "number": 15913,
+  "state": "OPEN",
+  "stateReason": null,
+  "title": "Documenting Class Reference linking should not require Class Name for inherited classes.",
+  "up": 0,
+  "updatedAt": "2026-12-20T00:05:48Z",
+  "url": "https://github.com/godotengine/godot-proposals/issues/15913"
+}

@@ -19,7 +19,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Migrate GDScript to the GDExtension mechanism and overhaul the implementation",
-  "up": 97,
+  "up": 96,
   "updatedAt": "2026-08-08T02:37:07Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/14652"
 }

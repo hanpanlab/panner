@@ -5,7 +5,7 @@
     "workaround": null
   },
   "assignees": 0,
-  "closedAt": null,
+  "closedAt": "2026-12-14T15:04:54Z",
   "comments": 0,
   "createdAt": "2026-09-25T08:57:19Z",
   "down": 0,
@@ -15,10 +15,10 @@
   ],
   "milestone": null,
   "number": 15570,
-  "state": "OPEN",
-  "stateReason": null,
+  "state": "CLOSED",
+  "stateReason": "COMPLETED",
   "title": "Remove dock options buttons in favor of RMB",
   "up": 35,
-  "updatedAt": "2026-09-25T09:19:25Z",
+  "updatedAt": "2026-12-14T15:04:54Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/15570"
 }

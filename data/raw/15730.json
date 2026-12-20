@@ -18,7 +18,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Add a button for deleting and editing Tileset patterns",
-  "up": 3,
+  "up": 4,
   "updatedAt": "2026-11-01T22:35:41Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/15730"
 }

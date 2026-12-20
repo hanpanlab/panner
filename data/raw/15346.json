@@ -6,7 +6,7 @@
   },
   "assignees": 0,
   "closedAt": null,
-  "comments": 0,
+  "comments": 1,
   "createdAt": "2026-08-08T15:40:20Z",
   "down": 0,
   "labels": [
@@ -20,6 +20,6 @@
   "stateReason": null,
   "title": "Add asynchronous shader compilation support for WebGL when the game is loading",
   "up": 0,
-  "updatedAt": "2026-08-10T21:00:51Z",
+  "updatedAt": "2026-12-15T08:36:04Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/15346"
 }

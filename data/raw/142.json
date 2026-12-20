@@ -19,7 +19,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Add dependency handling and enable users to organize and publish addons and addon-collections as packages",
-  "up": 93,
+  "up": 94,
   "updatedAt": "2026-08-11T15:27:56Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/142"
 }

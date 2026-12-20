@@ -19,7 +19,7 @@
   "state": "CLOSED",
   "stateReason": "NOT_PLANNED",
   "title": "Switch from SCons to Meson to improve Godot's build performance",
-  "up": 32,
+  "up": 33,
   "updatedAt": "2024-02-13T08:52:22Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/1797"
 }

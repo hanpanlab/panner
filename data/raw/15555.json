@@ -17,7 +17,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Make node (de)selection part of the editor's undo/redo state",
-  "up": 11,
+  "up": 12,
   "updatedAt": "2026-11-03T04:05:41Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/15555"
 }

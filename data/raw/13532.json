@@ -19,7 +19,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Add tvOS (Apple TV) support",
-  "up": 25,
-  "updatedAt": "2026-09-27T15:22:21Z",
+  "up": 26,
+  "updatedAt": "2026-12-16T06:51:02Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/13532"
 }

@@ -18,7 +18,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Allow for setting the X and Y FOV/frustrum sizes independently, and/or modifying the view transform",
-  "up": 11,
+  "up": 12,
   "updatedAt": "2021-10-25T20:34:36Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/1250"
 }

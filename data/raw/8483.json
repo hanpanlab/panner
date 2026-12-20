@@ -18,7 +18,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Add annotation to postpone loading of an @export-ed `Resource` within a `PackedScene` until instantiation",
-  "up": 19,
+  "up": 18,
   "updatedAt": "2026-06-17T19:25:22Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/8483"
 }

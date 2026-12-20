@@ -17,7 +17,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Implement mesh shading in RenderingDevice",
-  "up": 44,
+  "up": 45,
   "updatedAt": "2025-01-25T11:31:36Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/6822"
 }

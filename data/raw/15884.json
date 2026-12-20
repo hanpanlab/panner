@@ -1,0 +1,21 @@
+{
+  "answers": {
+    "core": null,
+    "format": "form2026",
+    "workaround": null
+  },
+  "assignees": 0,
+  "closedAt": "2026-12-14T16:31:52Z",
+  "comments": 2,
+  "createdAt": "2026-12-14T16:22:45Z",
+  "down": 0,
+  "labels": [],
+  "milestone": null,
+  "number": 15884,
+  "state": "CLOSED",
+  "stateReason": "COMPLETED",
+  "title": "Release updated Docs same day as Major Version Release day",
+  "up": 0,
+  "updatedAt": "2026-12-14T16:33:43Z",
+  "url": "https://github.com/godotengine/godot-proposals/issues/15884"
+}

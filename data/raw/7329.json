@@ -19,7 +19,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Add structs in GDScript",
-  "up": 719,
+  "up": 718,
   "updatedAt": "2026-12-02T22:58:40Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/7329"
 }

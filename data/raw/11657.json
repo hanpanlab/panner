@@ -18,7 +18,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Rename OmniLight3D to PointLight3D",
-  "up": 10,
+  "up": 11,
   "updatedAt": "2025-01-29T07:59:57Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/11657"
 }

@@ -5,19 +5,19 @@
     "workaround": "It's not script related, so no.\nIt's possible to lock every object by hand that should not be moved, but that equates to the amount of work required to select the wanted objects by hand, plus it still doesn't enable box selection."
   },
   "assignees": 0,
-  "closedAt": "2026-08-04T15:58:48Z",
-  "comments": 8,
+  "closedAt": null,
+  "comments": 10,
   "createdAt": "2020-05-01T10:25:59Z",
   "down": 0,
   "labels": [
     "topic:editor"
   ],
-  "milestone": "4.6",
+  "milestone": "4.x",
   "number": 776,
-  "state": "CLOSED",
-  "stateReason": "COMPLETED",
+  "state": "OPEN",
+  "stateReason": "REOPENED",
   "title": "Allow disabling of mouse drag -> auto selecting and moving objects",
   "up": 7,
-  "updatedAt": "2026-12-02T13:36:47Z",
+  "updatedAt": "2026-12-17T11:13:49Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/776"
 }
