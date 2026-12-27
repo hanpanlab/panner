@@ -17,7 +17,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Add Contextual Scene Editing",
-  "up": 8,
+  "up": 9,
   "updatedAt": "2026-09-17T19:44:30Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/13999"
 }

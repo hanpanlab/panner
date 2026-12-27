@@ -18,7 +18,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Add Center View and Focus Selection to Game workspace",
-  "up": 4,
+  "up": 5,
   "updatedAt": "2025-08-24T13:39:22Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/8130"
 }

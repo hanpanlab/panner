@@ -17,7 +17,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Add a method to play a sound file directly in code without instancing an AudioStreamPlayer node",
-  "up": 32,
+  "up": 33,
   "updatedAt": "2025-11-19T05:24:48Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/7350"
 }

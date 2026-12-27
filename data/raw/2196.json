@@ -18,7 +18,7 @@
   "state": "CLOSED",
   "stateReason": "COMPLETED",
   "title": "Create a more powerful and customizable workflow for custom post-processing effects",
-  "up": 55,
+  "up": 56,
   "updatedAt": "2026-08-31T21:51:11Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/2196"
 }

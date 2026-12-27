@@ -1,0 +1,23 @@
+{
+  "answers": {
+    "core": null,
+    "format": "form2026",
+    "workaround": null
+  },
+  "assignees": 0,
+  "closedAt": null,
+  "comments": 0,
+  "createdAt": "2026-12-21T22:22:56Z",
+  "down": 0,
+  "labels": [
+    "topic:editor"
+  ],
+  "milestone": null,
+  "number": 15923,
+  "state": "OPEN",
+  "stateReason": null,
+  "title": "Add methods to manually refresh the various part of the editor UI, or make the UI more responsive to changes.",
+  "up": 0,
+  "updatedAt": "2026-12-21T23:31:28Z",
+  "url": "https://github.com/godotengine/godot-proposals/issues/15923"
+}

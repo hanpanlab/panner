@@ -17,7 +17,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "GDScript: Declarative signal connections, `when $Button.pressed:`",
-  "up": 13,
+  "up": 12,
   "updatedAt": "2023-11-18T16:20:16Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/7112"
 }

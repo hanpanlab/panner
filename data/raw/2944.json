@@ -17,7 +17,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Add typed tuples to GDScript",
-  "up": 182,
+  "up": 183,
   "updatedAt": "2026-09-29T13:03:27Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/2944"
 }

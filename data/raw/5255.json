@@ -17,7 +17,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Allow type specification of root node for exported PackedScenes",
-  "up": 87,
+  "up": 88,
   "updatedAt": "2025-02-17T19:48:38Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/5255"
 }

@@ -17,7 +17,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Use an intermediate representation format for GDScript",
-  "up": 93,
+  "up": 94,
   "updatedAt": "2026-08-14T21:15:21Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/8605"
 }

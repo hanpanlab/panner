@@ -18,7 +18,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Add a \"Mask2D\" node (and/or a \"mask_parent\" property for Sprite2D)",
-  "up": 330,
+  "up": 331,
   "updatedAt": "2026-11-29T10:41:04Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/4282"
 }

@@ -19,7 +19,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Unify bezier animations in the animation player",
-  "up": 13,
+  "up": 14,
   "updatedAt": "2026-01-29T02:27:17Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/392"
 }

@@ -15,7 +15,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Improve usability in Display Unshaded debug draw mode",
-  "up": 4,
+  "up": 5,
   "updatedAt": "2026-12-12T05:55:58Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/15868"
 }

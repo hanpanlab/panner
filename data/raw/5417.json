@@ -17,7 +17,7 @@
   "state": "OPEN",
   "stateReason": "REOPENED",
   "title": "Add Network Emulation features (latency, packet loss, throttling)",
-  "up": 35,
+  "up": 36,
   "updatedAt": "2025-05-31T23:53:05Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/5417"
 }

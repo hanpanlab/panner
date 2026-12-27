@@ -20,7 +20,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Implement support for updating plugins inside the editor",
-  "up": 67,
+  "up": 68,
   "updatedAt": "2025-02-05T07:10:04Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/8451"
 }

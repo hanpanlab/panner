@@ -17,7 +17,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Add priority to project settings",
-  "up": 4,
+  "up": 5,
   "updatedAt": "2026-12-19T04:57:30Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/15894"
 }

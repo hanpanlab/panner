@@ -18,7 +18,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Add `AnimationPlayer.play_flipped()` to play mirrored 3D animations",
-  "up": 21,
+  "up": 22,
   "updatedAt": "2024-03-02T18:05:25Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/8478"
 }

@@ -1,0 +1,21 @@
+{
+  "answers": {
+    "core": null,
+    "format": "form2026",
+    "workaround": null
+  },
+  "assignees": 0,
+  "closedAt": null,
+  "comments": 20,
+  "createdAt": "2026-12-24T23:03:58Z",
+  "down": 7,
+  "labels": [],
+  "milestone": null,
+  "number": 15936,
+  "state": "OPEN",
+  "stateReason": null,
+  "title": "Add a festive splash screen / logo for the month of December",
+  "up": 14,
+  "updatedAt": "2026-12-26T20:01:09Z",
+  "url": "https://github.com/godotengine/godot-proposals/issues/15936"
+}

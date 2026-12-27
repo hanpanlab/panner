@@ -18,7 +18,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Origin rebasing",
-  "up": 5,
+  "up": 6,
   "updatedAt": "2026-12-12T14:03:10Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/15870"
 }

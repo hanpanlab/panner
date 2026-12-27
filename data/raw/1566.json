@@ -17,7 +17,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Implement namespaces in GDScript",
-  "up": 256,
+  "up": 259,
   "updatedAt": "2026-10-23T03:17:23Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/1566"
 }

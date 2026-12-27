@@ -18,7 +18,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Add an API to register custom Variant types (GDExtension, module)",
-  "up": 49,
+  "up": 50,
   "updatedAt": "2025-10-30T08:53:55Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/11797"
 }

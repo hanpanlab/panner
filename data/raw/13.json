@@ -6,7 +6,7 @@
   },
   "assignees": 0,
   "closedAt": null,
-  "comments": 40,
+  "comments": 41,
   "createdAt": "2019-09-04T01:37:46Z",
   "down": 0,
   "labels": [
@@ -19,6 +19,6 @@
   "stateReason": null,
   "title": "Add a Spreadsheet resource for handling tabular data",
   "up": 143,
-  "updatedAt": "2025-03-25T00:56:06Z",
+  "updatedAt": "2026-12-25T23:06:03Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/13"
 }

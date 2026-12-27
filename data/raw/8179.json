@@ -19,7 +19,7 @@
   "state": "OPEN",
   "stateReason": "REOPENED",
   "title": "Add support for soft shadows in DynamicFont rendering",
-  "up": 20,
+  "up": 21,
   "updatedAt": "2026-05-03T17:26:53Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/8179"
 }

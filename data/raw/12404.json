@@ -6,7 +6,7 @@
   },
   "assignees": 0,
   "closedAt": null,
-  "comments": 4,
+  "comments": 6,
   "createdAt": "2025-05-10T16:51:00Z",
   "down": 0,
   "labels": [
@@ -18,6 +18,6 @@
   "stateReason": null,
   "title": "Add alloc-free way to enumerate Node children in C#",
   "up": 16,
-  "updatedAt": "2025-05-17T01:45:20Z",
+  "updatedAt": "2026-12-21T13:38:06Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/12404"
 }

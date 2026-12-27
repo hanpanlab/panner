@@ -18,7 +18,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Add smooth scrolling option to all scrollable controls",
-  "up": 74,
+  "up": 75,
   "updatedAt": "2025-03-23T23:05:39Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/5386"
 }

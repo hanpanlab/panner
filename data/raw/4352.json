@@ -17,7 +17,7 @@
   "state": "OPEN",
   "stateReason": "REOPENED",
   "title": "Allow multiple transitions with the same from and to nodes in Animation State Machine",
-  "up": 10,
+  "up": 11,
   "updatedAt": "2024-03-06T17:24:16Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/4352"
 }

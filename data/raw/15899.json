@@ -9,13 +9,16 @@
   "comments": 0,
   "createdAt": "2026-12-17T14:25:07Z",
   "down": 0,
-  "labels": [],
+  "labels": [
+    "topic:3d",
+    "topic:physics"
+  ],
   "milestone": null,
   "number": 15899,
   "state": "OPEN",
   "stateReason": null,
   "title": "Updating Generic6DOFJoint3D anchors without rebuilding the joint",
   "up": 0,
-  "updatedAt": "2026-12-17T14:25:07Z",
+  "updatedAt": "2026-12-21T23:35:24Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/15899"
 }

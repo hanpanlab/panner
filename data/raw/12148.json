@@ -6,7 +6,7 @@
   },
   "assignees": 0,
   "closedAt": null,
-  "comments": 1,
+  "comments": 2,
   "createdAt": "2025-04-03T13:44:49Z",
   "down": 0,
   "labels": [
@@ -18,7 +18,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Unify 3D snapping",
-  "up": 5,
-  "updatedAt": "2025-04-20T19:17:29Z",
+  "up": 6,
+  "updatedAt": "2026-12-24T21:47:29Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/12148"
 }

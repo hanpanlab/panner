@@ -1,0 +1,23 @@
+{
+  "answers": {
+    "core": null,
+    "format": "form2026",
+    "workaround": null
+  },
+  "assignees": 0,
+  "closedAt": "2026-12-23T13:28:24Z",
+  "comments": 1,
+  "createdAt": "2026-12-22T20:34:14Z",
+  "down": 0,
+  "labels": [
+    "archived"
+  ],
+  "milestone": null,
+  "number": 15927,
+  "state": "CLOSED",
+  "stateReason": "DUPLICATE",
+  "title": "Add an @export property_hint to translate an exported String",
+  "up": 0,
+  "updatedAt": "2026-12-23T13:28:33Z",
+  "url": "https://github.com/godotengine/godot-proposals/issues/15927"
+}

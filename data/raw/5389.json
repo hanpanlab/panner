@@ -17,7 +17,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Make `ProjectSettings.load_resource_pack()` able to load a PCK from a stream of data instead of a file path",
-  "up": 21,
+  "up": 22,
   "updatedAt": "2025-09-23T14:29:18Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/5389"
 }

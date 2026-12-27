@@ -19,7 +19,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Clean up Export panel",
-  "up": 56,
+  "up": 57,
   "updatedAt": "2026-10-06T01:25:51Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/15388"
 }

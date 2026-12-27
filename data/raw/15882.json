@@ -17,7 +17,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Add a way to get the current song on AudioStreamPlaybackPlaylist",
-  "up": 0,
+  "up": 1,
   "updatedAt": "2026-12-15T14:34:11Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/15882"
 }

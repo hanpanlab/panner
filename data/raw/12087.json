@@ -17,7 +17,7 @@
   "state": "OPEN",
   "stateReason": "REOPENED",
   "title": "Add support for DualSense adaptive triggers and haptic feedback",
-  "up": 20,
+  "up": 21,
   "updatedAt": "2026-11-10T11:17:34Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/12087"
 }

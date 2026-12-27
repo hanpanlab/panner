@@ -20,6 +20,6 @@
   "stateReason": null,
   "title": "Add a graph demonstrating what a specific `AudioEffectFilter` and `AudioEffectEQ` does to each frequency",
   "up": 6,
-  "updatedAt": "2026-10-04T12:32:30Z",
+  "updatedAt": "2026-12-21T19:55:56Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/15429"
 }

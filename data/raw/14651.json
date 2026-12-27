@@ -17,7 +17,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Add an editor setting to prevent workspace switching when selecting a 2D/3D node",
-  "up": 9,
+  "up": 10,
   "updatedAt": "2026-04-14T03:37:13Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/14651"
 }

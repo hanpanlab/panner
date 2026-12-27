@@ -18,7 +18,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Add a control suitable for displaying long lists with customizable content (virtual scrolling)",
-  "up": 21,
+  "up": 23,
   "updatedAt": "2026-08-29T12:34:02Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/9678"
 }

@@ -9,13 +9,16 @@
   "comments": 2,
   "createdAt": "2026-12-18T09:25:58Z",
   "down": 0,
-  "labels": [],
+  "labels": [
+    "topic:3d",
+    "topic:rendering"
+  ],
   "milestone": null,
   "number": 15901,
   "state": "OPEN",
   "stateReason": "REOPENED",
   "title": "Store a direct lit term in the Lightmap Probes",
   "up": 0,
-  "updatedAt": "2026-12-20T13:26:19Z",
+  "updatedAt": "2026-12-21T23:36:13Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/15901"
 }

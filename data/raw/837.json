@@ -17,7 +17,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Add function to stringify GDScript symbols (reflection)",
-  "up": 35,
+  "up": 37,
   "updatedAt": "2025-05-14T13:25:50Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/837"
 }

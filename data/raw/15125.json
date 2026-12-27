@@ -18,7 +18,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Change the editor \"modes\" into tabs to create a consistent editor hierarchy and free the center panel (UI/UX mockup)",
-  "up": 10,
+  "up": 11,
   "updatedAt": "2026-07-09T20:58:38Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/15125"
 }

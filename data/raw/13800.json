@@ -17,7 +17,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "GdScript Generics for classes and functions",
-  "up": 23,
+  "up": 24,
   "updatedAt": "2026-04-26T01:10:49Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/13800"
 }

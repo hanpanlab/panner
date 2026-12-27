@@ -6,7 +6,7 @@
   },
   "assignees": 0,
   "closedAt": null,
-  "comments": 9,
+  "comments": 10,
   "createdAt": "2025-02-27T21:31:34Z",
   "down": 0,
   "labels": [
@@ -19,6 +19,6 @@
   "stateReason": null,
   "title": "Add support for per-vertex lighting functions in shaders",
   "up": 25,
-  "updatedAt": "2026-06-25T01:12:13Z",
+  "updatedAt": "2026-12-22T12:14:07Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/11866"
 }

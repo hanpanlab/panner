@@ -6,7 +6,7 @@
   },
   "assignees": 0,
   "closedAt": null,
-  "comments": 5,
+  "comments": 6,
   "createdAt": "2026-09-27T19:19:21Z",
   "down": 0,
   "labels": [
@@ -18,6 +18,6 @@
   "stateReason": null,
   "title": "Add Class Types to Variables Containing Resources",
   "up": 0,
-  "updatedAt": "2026-09-29T03:38:28Z",
+  "updatedAt": "2026-12-26T01:22:52Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/15579"
 }

@@ -17,7 +17,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Add a TableControl node for complex column-row data sets in UIs",
-  "up": 31,
+  "up": 33,
   "updatedAt": "2024-05-06T02:10:58Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/97"
 }

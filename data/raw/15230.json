@@ -18,7 +18,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Add a new annotation for translating exported strings",
-  "up": 6,
+  "up": 7,
   "updatedAt": "2026-08-03T21:53:23Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/15230"
 }

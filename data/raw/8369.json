@@ -17,7 +17,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Infer implicit void return type in GDScript for functions without return values",
-  "up": 7,
+  "up": 8,
   "updatedAt": "2026-08-22T18:58:36Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/8369"
 }

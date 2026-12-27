@@ -17,7 +17,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "GDScript: Add `@read_only` annotation for variables",
-  "up": 7,
+  "up": 8,
   "updatedAt": "2026-10-29T22:41:40Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/13285"
 }

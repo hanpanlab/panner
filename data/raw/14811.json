@@ -18,7 +18,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Redesign FileSystem header",
-  "up": 46,
-  "updatedAt": "2026-12-20T15:41:19Z",
+  "up": 48,
+  "updatedAt": "2026-12-25T21:44:17Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/14811"
 }

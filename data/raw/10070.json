@@ -17,7 +17,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Improve local multiplayer support by tracking `InputEvent`s and UI focus per player",
-  "up": 23,
+  "up": 24,
   "updatedAt": "2026-04-18T21:27:35Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/10070"
 }

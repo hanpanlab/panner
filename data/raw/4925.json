@@ -17,7 +17,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Provide a way to load resources without running scripts",
-  "up": 178,
+  "up": 179,
   "updatedAt": "2026-09-10T19:22:36Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/4925"
 }

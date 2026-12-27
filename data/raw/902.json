@@ -5,21 +5,20 @@
     "workaround": "Nope."
   },
   "assignees": 0,
-  "closedAt": "2023-01-16T21:10:26Z",
-  "comments": 37,
+  "closedAt": null,
+  "comments": 39,
   "createdAt": "2020-05-26T12:41:04Z",
   "down": 0,
   "labels": [
-    "archived",
     "topic:core",
     "topic:gdscript"
   ],
   "milestone": null,
   "number": 902,
-  "state": "CLOSED",
-  "stateReason": "NOT_PLANNED",
+  "state": "OPEN",
+  "stateReason": "REOPENED",
   "title": "Add ability to pass arguments to functions by name ",
-  "up": 156,
-  "updatedAt": "2026-05-13T18:57:28Z",
+  "up": 158,
+  "updatedAt": "2026-12-23T10:27:35Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/902"
 }

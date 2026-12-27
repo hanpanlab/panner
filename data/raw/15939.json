@@ -1,0 +1,25 @@
+{
+  "answers": {
+    "core": null,
+    "format": "form2026",
+    "workaround": null
+  },
+  "assignees": 0,
+  "closedAt": "2026-12-25T14:41:47Z",
+  "comments": 3,
+  "createdAt": "2026-12-25T13:13:23Z",
+  "down": 0,
+  "labels": [
+    "archived",
+    "topic:buildsystem",
+    "topic:platforms"
+  ],
+  "milestone": null,
+  "number": 15939,
+  "state": "CLOSED",
+  "stateReason": "NOT_PLANNED",
+  "title": "Adding build support for the E2K (Elbrus2000) CPU architecture",
+  "up": 0,
+  "updatedAt": "2026-12-25T14:42:33Z",
+  "url": "https://github.com/godotengine/godot-proposals/issues/15939"
+}

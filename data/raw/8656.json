@@ -18,7 +18,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Expose method `LightmapGI.bake()` in editor and exported projects",
-  "up": 47,
+  "up": 48,
   "updatedAt": "2026-05-27T17:08:04Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/8656"
 }

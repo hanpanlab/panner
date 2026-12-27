@@ -17,7 +17,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Add a combined 2D/3D viewport tab next to (2D 3D Script AssetLib) to allow editing and previewing 2D and 3D nodes together",
-  "up": 35,
+  "up": 36,
   "updatedAt": "2024-12-21T16:43:40Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/6935"
 }

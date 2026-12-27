@@ -1,0 +1,21 @@
+{
+  "answers": {
+    "core": null,
+    "format": "form2026",
+    "workaround": null
+  },
+  "assignees": 0,
+  "closedAt": null,
+  "comments": 0,
+  "createdAt": "2026-12-25T03:09:51Z",
+  "down": 0,
+  "labels": [],
+  "milestone": null,
+  "number": 15938,
+  "state": "OPEN",
+  "stateReason": null,
+  "title": "Add a \"visibility_range\" scaler for Camera3D (for FOV-dependent manual LOD)",
+  "up": 0,
+  "updatedAt": "2026-12-25T03:09:51Z",
+  "url": "https://github.com/godotengine/godot-proposals/issues/15938"
+}

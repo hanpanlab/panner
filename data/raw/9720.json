@@ -6,7 +6,7 @@
   },
   "assignees": 0,
   "closedAt": null,
-  "comments": 0,
+  "comments": 1,
   "createdAt": "2024-05-10T09:38:15Z",
   "down": 0,
   "labels": [
@@ -19,6 +19,6 @@
   "stateReason": null,
   "title": "Add a shortcut to select all keyframes in the animation editor",
   "up": 4,
-  "updatedAt": "2024-05-12T22:41:00Z",
+  "updatedAt": "2026-12-22T02:44:39Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/9720"
 }

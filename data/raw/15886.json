@@ -18,7 +18,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Allow searching for unique-name nodes in SceneTree with \"%\"",
-  "up": 6,
+  "up": 7,
   "updatedAt": "2026-12-15T14:33:04Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/15886"
 }

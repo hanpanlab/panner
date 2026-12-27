@@ -6,9 +6,9 @@
   },
   "assignees": 0,
   "closedAt": null,
-  "comments": 16,
+  "comments": 26,
   "createdAt": "2026-08-28T09:49:50Z",
-  "down": 11,
+  "down": 22,
   "labels": [
     "topic:core",
     "topic:gdscript"
@@ -18,7 +18,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Formalize GDScripts as classes",
-  "up": 25,
-  "updatedAt": "2026-09-02T19:47:42Z",
+  "up": 92,
+  "updatedAt": "2026-12-25T18:47:51Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/15449"
 }

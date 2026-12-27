@@ -5,7 +5,7 @@
     "workaround": null
   },
   "assignees": 0,
-  "closedAt": null,
+  "closedAt": "2026-12-21T16:36:35Z",
   "comments": 12,
   "createdAt": "2026-03-31T15:38:06Z",
   "down": 0,
@@ -14,10 +14,10 @@
   ],
   "milestone": "4.9",
   "number": 14581,
-  "state": "OPEN",
-  "stateReason": null,
+  "state": "CLOSED",
+  "stateReason": "COMPLETED",
   "title": "Extend SpringBoneSimulator3D to detect collisions to the chain between the joints",
   "up": 2,
-  "updatedAt": "2026-12-19T17:25:23Z",
+  "updatedAt": "2026-12-21T16:36:35Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/14581"
 }

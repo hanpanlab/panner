@@ -6,7 +6,7 @@
   },
   "assignees": 0,
   "closedAt": null,
-  "comments": 1,
+  "comments": 2,
   "createdAt": "2025-04-17T04:02:15Z",
   "down": 0,
   "labels": [
@@ -20,6 +20,6 @@
   "stateReason": null,
   "title": "Allow FileDialog and EditorFileDialog to accept full file paths",
   "up": 2,
-  "updatedAt": "2025-04-17T13:35:32Z",
+  "updatedAt": "2026-12-26T14:50:19Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/12262"
 }

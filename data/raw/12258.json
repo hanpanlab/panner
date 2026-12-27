@@ -19,7 +19,7 @@
   "state": "OPEN",
   "stateReason": null,
   "title": "Port community motion blur addon",
-  "up": 24,
+  "up": 25,
   "updatedAt": "2026-01-15T13:17:14Z",
   "url": "https://github.com/godotengine/godot-proposals/issues/12258"
 }
